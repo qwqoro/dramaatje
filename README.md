@@ -121,7 +121,7 @@ Give this repository to a coding agent that can run commands on your computer (f
 it something like this:
 
 ```text
-Build the Android APK of this app: <link to this repository>
+Build the Android APK of this app: https://github.com/qwqoro/dramaatje
 Clone it, follow the "Option 2: build it yourself" steps in its README, and install any missing tools
 (Node.js 22+, a JDK 21, the Android SDK) after checking with me. When it's done, tell me where the APK is and how
 to put it on my phone.
@@ -141,7 +141,7 @@ to put it on my phone.
 1. Get the code and install the dependencies:
 
    ```bash
-   git clone <link to this repository> dramaatje
+   git clone https://github.com/qwqoro/dramaatje dramaatje
    cd dramaatje
    npm install
    ```
