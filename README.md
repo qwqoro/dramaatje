@@ -115,6 +115,16 @@ out loud · numbers, phone numbers, postcodes and prices.
 The app isn't on the Play Store. To install it you build the APK (the Android install file) from this repository
 and copy it to your phone. You can let an AI agent do the building, or do it yourself.
 
+### Option 0: download APK from Releases
+
+If you are brave, go to [Releases](https://github.com/qwqoro/dramaatje/releases) – there is a pre-built APK you can download & install: https://github.com/qwqoro/dramaatje/releases/download/v1.0.0/Dramaatje-1.0.0.apk
+
+1. Download `Dramaatje-1.0.0.apk` on your Android phone (Android 7.0 or newer) and open it;
+2. Allow installing from your browser or file manager when asked;
+3. If Play Protect warns about an unknown developer, choose "Install anyway".
+
+**SHA-256**: `1e0c1346cfb403045020e77ab061b3b167ec85317d0c172dab8c64fe55547107`
+
 ### Option 1: let your AI agent build it
 
 Give this repository to a coding agent that can run commands on your computer (for example Claude Code) and ask
