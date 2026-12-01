@@ -1,0 +1,12 @@
+{
+  "appId": "nl.dramaatje.app",
+  "appName": "Dramaatje",
+  "webDir": "www",
+  "backgroundColor": "#e8590c",
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_dramaatje",
+      "iconColor": "#e8590c"
+    }
+  }
+}

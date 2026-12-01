@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#e8590c">
+  <title>Dramaatje</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Splash screen (app/splash.js): on screen from the very first frame, faded out once the first screen is ready.
+       Same orange and white chat bubble as the Android launch screen, so opening the app has no flash. -->
+  <div id="splash" aria-hidden="true">
+    <svg class="splash-bubble" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" fill="#fff"/></svg>
+    <span class="splash-word">Dramaatje</span>
+  </div>
+  <div id="app" class="app"></div>
+  <div id="sheet-root"></div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

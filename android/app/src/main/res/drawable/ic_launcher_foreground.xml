@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The app icon's white chat bubble (same shape as the "chat" icon in app/icons.js and the launch screen's bubble),
+     on the orange of values/ic_launcher_background.xml. Android draws an icon on a 108 dp square and shows about the
+     middle 72 dp, cut to the phone's icon shape, so the bubble's circle sits in the centre with its tail well inside
+     that. Also the monochrome layer for Android 13+ themed icons (the phone tints it). Android 7 uses the PNGs in
+     mipmap-*/ instead. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="54"
+    android:viewportHeight="54">
+    <group android:translateX="15" android:translateY="15">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M7.9,20A9,9 0,1 0,4 16.1L2,22Z" />
+    </group>
+</vector>

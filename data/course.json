@@ -1,0 +1,3422 @@
+{
+ "title": "Dramaatje",
+ "lessonCount": 157,
+ "parts": [
+  {
+   "part": 0,
+   "name": null,
+   "units": [
+    {
+     "unit": 0,
+     "name": "Eerst even oefenen",
+     "lessons": [
+      "0.1",
+      "0.2",
+      "0.3",
+      "0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "name": "Nieuw hier",
+   "units": [
+    {
+     "unit": 1,
+     "name": "De nepverhuurder",
+     "lessons": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "1.5"
+     ]
+    },
+    {
+     "unit": 2,
+     "name": "Joost op de bank",
+     "lessons": [
+      "1.6",
+      "1.7",
+      "1.8",
+      "1.9",
+      "1.10"
+     ]
+    },
+    {
+     "unit": 3,
+     "name": "De lunchdief",
+     "lessons": [
+      "1.11",
+      "1.12",
+      "1.13",
+      "1.14",
+      "1.15"
+     ]
+    },
+    {
+     "unit": 4,
+     "name": "Joost in de gracht",
+     "lessons": [
+      "1.16",
+      "1.17",
+      "1.18",
+      "1.19",
+      "1.20"
+     ]
+    },
+    {
+     "unit": 5,
+     "name": "Fiets weg!",
+     "lessons": [
+      "1.21",
+      "1.22",
+      "1.23",
+      "1.24",
+      "1.25"
+     ]
+    },
+    {
+     "unit": 6,
+     "name": "Koningsdag",
+     "lessons": [
+      "1.26",
+      "1.27",
+      "1.28",
+      "1.29",
+      "1.30"
+     ]
+    },
+    {
+     "unit": 7,
+     "name": "De schoonmoeder",
+     "lessons": [
+      "1.31",
+      "1.32",
+      "1.33",
+      "1.34",
+      "1.35"
+     ]
+    },
+    {
+     "unit": 8,
+     "name": "De klassenapp",
+     "lessons": [
+      "1.36",
+      "1.37",
+      "1.38",
+      "1.39",
+      "1.40"
+     ]
+    },
+    {
+     "unit": 9,
+     "name": "Dagje Den Haag",
+     "lessons": [
+      "1.41",
+      "1.42",
+      "1.43",
+      "1.44",
+      "1.45"
+     ]
+    },
+    {
+     "unit": 10,
+     "name": "Sinterklaas",
+     "lessons": [
+      "1.46",
+      "1.47",
+      "1.48",
+      "1.49",
+      "1.50",
+      "1.51"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "name": "Erbij horen",
+   "units": [
+    {
+     "unit": 1,
+     "name": "Schimmel",
+     "lessons": [
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.5"
+     ]
+    },
+    {
+     "unit": 2,
+     "name": "De reorganisatie",
+     "lessons": [
+      "2.6",
+      "2.7",
+      "2.8",
+      "2.9",
+      "2.10"
+     ]
+    },
+    {
+     "unit": 3,
+     "name": "Het schooladvies",
+     "lessons": [
+      "2.11",
+      "2.12",
+      "2.13",
+      "2.14",
+      "2.15"
+     ]
+    },
+    {
+     "unit": 4,
+     "name": "De verkiezingen",
+     "lessons": [
+      "2.16",
+      "2.17",
+      "2.18",
+      "2.19",
+      "2.20"
+     ]
+    },
+    {
+     "unit": 5,
+     "name": "De blauwe envelop",
+     "lessons": [
+      "2.21",
+      "2.22",
+      "2.23",
+      "2.24",
+      "2.25"
+     ]
+    },
+    {
+     "unit": 6,
+     "name": "Brieven op zolder",
+     "lessons": [
+      "2.26",
+      "2.27",
+      "2.28",
+      "2.29",
+      "2.30"
+     ]
+    },
+    {
+     "unit": 7,
+     "name": "De sollicitatie",
+     "lessons": [
+      "2.31",
+      "2.32",
+      "2.33",
+      "2.34",
+      "2.35"
+     ]
+    },
+    {
+     "unit": 8,
+     "name": "De volkstuin",
+     "lessons": [
+      "2.36",
+      "2.37",
+      "2.38",
+      "2.39",
+      "2.40"
+     ]
+    },
+    {
+     "unit": 9,
+     "name": "Het profiel",
+     "lessons": [
+      "2.41",
+      "2.42",
+      "2.43",
+      "2.44",
+      "2.45"
+     ]
+    },
+    {
+     "unit": 10,
+     "name": "De kraamweek",
+     "lessons": [
+      "2.46",
+      "2.47",
+      "2.48",
+      "2.49",
+      "2.50",
+      "2.51"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "name": "Vloeiend",
+   "units": [
+    {
+     "unit": 1,
+     "name": "De camerabeelden",
+     "lessons": [
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4",
+      "3.5"
+     ]
+    },
+    {
+     "unit": 2,
+     "name": "De uitkoop",
+     "lessons": [
+      "3.6",
+      "3.7",
+      "3.8",
+      "3.9",
+      "3.10"
+     ]
+    },
+    {
+     "unit": 3,
+     "name": "Opgebrand",
+     "lessons": [
+      "3.11",
+      "3.12",
+      "3.13",
+      "3.14",
+      "3.15"
+     ]
+    },
+    {
+     "unit": 4,
+     "name": "Trekkers op de snelweg",
+     "lessons": [
+      "3.16",
+      "3.17",
+      "3.18",
+      "3.19",
+      "3.20"
+     ]
+    },
+    {
+     "unit": 5,
+     "name": "Bezwaar!",
+     "lessons": [
+      "3.21",
+      "3.22",
+      "3.23",
+      "3.24",
+      "3.25"
+     ]
+    },
+    {
+     "unit": 6,
+     "name": "De groepsapp van 2B",
+     "lessons": [
+      "3.26",
+      "3.27",
+      "3.28",
+      "3.29",
+      "3.30"
+     ]
+    },
+    {
+     "unit": 7,
+     "name": "Het testament",
+     "lessons": [
+      "3.31",
+      "3.32",
+      "3.33",
+      "3.34",
+      "3.35"
+     ]
+    },
+    {
+     "unit": 8,
+     "name": "Gelekte appjes",
+     "lessons": [
+      "3.36",
+      "3.37",
+      "3.38",
+      "3.39",
+      "3.40"
+     ]
+    },
+    {
+     "unit": 9,
+     "name": "Het aanbod",
+     "lessons": [
+      "3.41",
+      "3.42",
+      "3.43",
+      "3.44",
+      "3.45"
+     ]
+    },
+    {
+     "unit": 10,
+     "name": "De bruiloft",
+     "lessons": [
+      "3.46",
+      "3.47",
+      "3.48",
+      "3.49",
+      "3.50",
+      "3.51"
+     ]
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "0.1",
+   "title": "Klinkers",
+   "kind": "warmup",
+   "part": 0,
+   "unit": 0,
+   "level": "pre-A1 (warm-up)",
+   "minutes": 6,
+   "skippable": true,
+   "requires": [],
+   "languagePoint": "Short vs long vowels: *man/maan, bed/beet, pit/piet, bot/boot, bus/buur*; the spelling rule — one letter for a short vowel, double the letter (or an open syllable) for a long one",
+   "knm": "Schiphol lies about 3 metres below sea level, on the bed of a drained lake",
+   "cast": [
+    "Emre"
+   ]
+  },
+  {
+   "id": "0.2",
+   "title": "Tweeklanken en lastige medeklinkers",
+   "kind": "warmup",
+   "part": 0,
+   "unit": 0,
+   "level": "pre-A1 (warm-up)",
+   "minutes": 6,
+   "skippable": true,
+   "requires": [
+    "0.1"
+   ],
+   "languagePoint": "Diphthongs: *ui, ij/ei, ou/au, eeuw, ieuw, uw*; tricky consonants: *g/ch, sch, r*, *w* vs *v*; the silent *-n* in *-en*",
+   "knm": "*Scheveningen*, the classic word used to tell apart native and non-native speakers",
+   "cast": [
+    "Emre"
+   ]
+  },
+  {
+   "id": "0.3",
+   "title": "Spellen",
+   "kind": "warmup",
+   "part": 0,
+   "unit": 0,
+   "level": "pre-A1 (warm-up)",
+   "minutes": 6,
+   "skippable": true,
+   "requires": [
+    "0.2"
+   ],
+   "languagePoint": "The alphabet out loud (*ij* is the \"lange ij\", *y* the \"Griekse ij\"); *Kunt u dat spellen? Kunt u dat herhalen?*; the phone spelling alphabet (*A van Anton, D van Dirk…*)",
+   "knm": "Spelling alphabets vary, and people often just improvise with any name (*D van Dirk*)",
+   "cast": [
+    "Emre",
+    "Shop medewerker"
+   ]
+  },
+  {
+   "id": "0.4",
+   "title": "Getallen en adressen",
+   "kind": "warmup",
+   "part": 0,
+   "unit": 0,
+   "level": "pre-A1 (warm-up)",
+   "minutes": 6,
+   "skippable": true,
+   "requires": [
+    "0.3"
+   ],
+   "languagePoint": "0–100 (*eenentwintig* = \"one-and-twenty\"); phone numbers (*06-…*); postcodes (*1181 AB*); prices (*twee vijftig*); house numbers with letters (*12A*)",
+   "knm": "A letter after a house number (*12A*) usually marks a flat inside a building shared with other addresses",
+   "cast": [
+    "Emre"
+   ]
+  },
+  {
+   "id": "1.1",
+   "title": "Hoi! Wie ben jij?",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 1,
+   "level": "A0 → A1",
+   "minutes": 8,
+   "skippable": false,
+   "requires": [],
+   "languagePoint": "Greeting and introducing yourself: *ik ben / ik heet / ik kom uit / ik woon in*; *jij–je–u*",
+   "knm": "*hoi / hallo / dag / doei*; when to use *u*",
+   "cast": [
+    "Mark",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "1.2",
+   "title": "Ik heb óók een contract!",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 1,
+   "level": "A0 → A1",
+   "minutes": 8,
+   "skippable": false,
+   "requires": [
+    "1.1"
+   ],
+   "languagePoint": "*zijn* and *hebben*; all subject pronouns, stressed and unstressed (*jij/je, zij/ze, wij/we*); numbers 0–20",
+   "knm": "Rental scams (*woningoplichting*) during the housing shortage",
+   "cast": [
+    "Sanne",
+    "Operator"
+   ]
+  },
+  {
+   "id": "1.3",
+   "title": "Mevrouw Bakker van beneden",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 1,
+   "level": "A1",
+   "minutes": 9,
+   "skippable": false,
+   "requires": [
+    "1.2"
+   ],
+   "languagePoint": "Present tense of regular verbs (*ik woon · jij / u / hij woont · wij wonen*); spelling with open and closed syllables (*wonen → ik woon, zitten → ik zit*); *f/v* and *s/z* (*blijven → ik blijf, lezen → ik lees*); *meneer / mevrouw*, *buurman / buurvrouw*",
+   "knm": "*je* or *u*: age, status, first contact; how to address an older neighbour",
+   "cast": [
+    "Mevrouw Bakker"
+   ]
+  },
+  {
+   "id": "1.4",
+   "title": "Waar is Mark?",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 1,
+   "level": "A1",
+   "minutes": 9,
+   "skippable": false,
+   "requires": [
+    "1.3"
+   ],
+   "languagePoint": "Yes/no questions with the verb first (*Woon jij hier? Heeft u een foto?*); the *jij* form drops its *-t* when *jij / je* comes after the verb, also with d-stems (*jij vindt → vind jij?*); question words *wie, wat, waar, wanneer, hoe, waarom, hoeveel*",
+   "knm": "112 vs 0900-8844; reporting a crime (*aangifte*) online with DigiD or at the police station",
+   "cast": [
+    "Mevrouw Bakker",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "1.5",
+   "title": "De echte eigenaar",
+   "kind": "ontknoping",
+   "part": 1,
+   "unit": 1,
+   "level": "A1",
+   "minutes": 11,
+   "skippable": false,
+   "requires": [
+    "1.4"
+   ],
+   "languagePoint": null,
+   "knm": "Renting safely: never pay before a viewing; check the owner in the Kadaster; the deposit is at most 2 months' basic rent ⚠︎",
+   "cast": [
+    "Kees Visser",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "1.6",
+   "title": "Een afspraak bij de gemeente",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 2,
+   "level": "A1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "1.5"
+   ],
+   "languagePoint": "*de* and *het* + *een* (rules of thumb: plurals are always *de*; *-je* words are always *het*; about ⅔ of nouns are *de*); telling the time (***half tien = 9:30!***); the days of the week",
+   "knm": "Register with the gemeente (BRP) within 5 days of moving in, and get a BSN ⚠︎; free language help at the library (*taalcafé*, *Taalhuis*)",
+   "cast": [
+    "Sanne",
+    "R. de Groot",
+    "Priya"
+   ]
+  },
+  {
+   "id": "1.7",
+   "title": "Geen sleutel, geen geld",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 2,
+   "level": "A1",
+   "minutes": 9,
+   "skippable": false,
+   "requires": [
+    "1.6"
+   ],
+   "languagePoint": "*niet* vs *geen*: *geen* replaces *een* or no article in front of a noun (*geen geld, geen sleutel*); *niet* negates everything else (verbs, adjectives, *de/het*-nouns). Chat-taal: *ff* (= *even*), *joh*",
+   "knm": "*even* as typical Dutch understatement; the unwritten rule that you don't wake a neighbour after 11pm without a very good reason",
+   "cast": [
+    "Joost",
+    "Sanne",
+    "Voordeur 🔔"
+   ]
+  },
+  {
+   "id": "1.8",
+   "title": "Is dat míjn kaas?!",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 2,
+   "level": "A1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "1.7"
+   ],
+   "languagePoint": "Possessives: *mijn, jouw/je, uw, zijn, haar, ons/onze, jullie, hun* · *van mij / van jou / van hem / van haar / van ons / van jullie / van hun*. Bonus: *mijn vriend* can sound like \"my boyfriend\" — *een vriend van mij* keeps it clearly platonic",
+   "knm": "The Dutch *briefje* (passive-aggressive note) as a real household genre; the shared kitty (*huishoudpot*) as the usual fix",
+   "cast": [
+    "Joost",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "1.9",
+   "title": "Vier fietsen en twee katten",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 2,
+   "level": "A1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "1.8"
+   ],
+   "languagePoint": "Plurals: most nouns *+ -en* (*fiets → fietsen, kat → katten*, consonant doubles to keep the vowel short; *boom → bomen*, one vowel is enough once the syllable reopens; *doos → dozen*, *s* becomes *z* the same way *v/z* came back in lesson 1.3); some nouns *+ -s* (*foto → foto's* with an apostrophe after *a, i, o, u, y*); numbers to 1,000; prices",
+   "knm": "*Pinnen* (paying by card) vs cash: many Dutch shops and markets are card-only or prefer it",
+   "cast": [
+    "Joost",
+    "Dennis",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "1.10",
+   "title": "Het huisoverleg",
+   "kind": "ontknoping",
+   "part": 1,
+   "unit": 2,
+   "level": "A1",
+   "minutes": 11,
+   "skippable": false,
+   "requires": [
+    "1.9"
+   ],
+   "languagePoint": null,
+   "knm": "You must register where you actually live, never just for the post ⚠︎; subletting needs the owner's permission; household size affects *toeslagen* (benefits); waste-sorting rules differ per gemeente ⚠︎",
+   "cast": [
+    "Sanne",
+    "Joost",
+    "Kees Visser",
+    "Mevrouw Bakker"
+   ]
+  },
+  {
+   "id": "1.11",
+   "title": "Om negen uur begin ik",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 3,
+   "level": "A1 → A2",
+   "minutes": 9,
+   "skippable": false,
+   "requires": [
+    "1.10"
+   ],
+   "languagePoint": "Inversion after a fronted time or place word: the verb stays in **second position**, so the subject moves after it (*Om negen uur **begin** ik*, not *Om negen uur ik begin*). Frequency words: *altijd, meestal, vaak, soms, nooit*",
+   "knm": "Punctuality and agenda culture; everyone — including your boss — gets *je*; a typical Dutch office lunch (*boterham + karnemelk*); floor numbering (*88-III* = third floor, *drie hoog*)",
+   "cast": [
+    "Emre",
+    "Ingrid"
+   ]
+  },
+  {
+   "id": "1.12",
+   "title": "Je mag hier niet zitten",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 3,
+   "level": "A2",
+   "minutes": 9,
+   "skippable": false,
+   "requires": [
+    "1.11"
+   ],
+   "languagePoint": "Modal verbs *kunnen, willen, moeten, mogen* + an infinitive, which goes all the way to the **end** of the clause",
+   "knm": "Office norms: asking questions is normal and expected, not a weakness",
+   "cast": [
+    "Emre"
+   ]
+  },
+  {
+   "id": "1.13",
+   "title": "Dit is van mij!",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 3,
+   "level": "A2",
+   "minutes": 9,
+   "skippable": false,
+   "requires": [
+    "1.12"
+   ],
+   "languagePoint": "*deze / die / dit / dat*: *deze/die* for *de*-words (*deze bak, die bak*), *dit/dat* for *het*-words (*dit bakje, dat bakje*); *deze/dit* = \"this\" (close, or just mentioned), *die/dat* = \"that\" (further, or already known) · *die/dat is van…* (\"that one's …'s\") · chat-taal: *hè?*, *hoezo?*",
+   "knm": "Small talk at work: weekend, weather, holiday plans",
+   "cast": [
+    "Lotte",
+    "Emre",
+    "Noa (stagiair)",
+    "Meneer Hassan (schoonmaker)"
+   ]
+  },
+  {
+   "id": "1.14",
+   "title": "Een groene bak met een wit etiket",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 3,
+   "level": "A2",
+   "minutes": 9,
+   "skippable": false,
+   "requires": [
+    "1.13"
+   ],
+   "languagePoint": "Adjective endings: add ***-e*** before a *de*-word (always) and before a *het*-word **with** *de/het, dit/dat* or a possessive (*het witte etiket*) — but **no** *-e* before a *het*-word with *een* or no article at all (*een wit etiket*)",
+   "knm": "Salary basics: *bruto* (gross) vs *netto* (net/take-home), paid monthly",
+   "cast": [
+    "Emre",
+    "Lotte"
+   ]
+  },
+  {
+   "id": "1.15",
+   "title": "De camera liegt niet",
+   "kind": "ontknoping",
+   "part": 1,
+   "unit": 3,
+   "level": "A2",
+   "minutes": 11,
+   "skippable": false,
+   "requires": [
+    "1.14"
+   ],
+   "languagePoint": null,
+   "knm": "*Trakteren* on your birthday (and other occasions); flat hierarchy in practice; contract basics: probation period (*proeftijd*), holiday pay (*vakantiegeld*, at least 8%, usually paid in May) ⚠︎",
+   "cast": [
+    "Emre",
+    "Ingrid"
+   ]
+  },
+  {
+   "id": "1.16",
+   "title": "Ik voel me niet lekker",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 4,
+   "level": "A2",
+   "minutes": 9,
+   "skippable": false,
+   "requires": [
+    "1.15"
+   ],
+   "languagePoint": "Reflexive verbs: *zich voelen* (to feel), *zich vergissen* (to be mistaken), *zich haasten* (to hurry) — each pronoun gets its own little reflexive word (*me, je, zich, ons, je, zich*); body parts; *ik heb hoofdpijn / buikpijn / keelpijn*",
+   "knm": "Calling in sick: your employer may not ask what's wrong with you, only whether and roughly when you expect to be back",
+   "cast": [
+    "Sanne",
+    "Ingrid",
+    "Joost"
+   ]
+  },
+  {
+   "id": "1.17",
+   "title": "Bel even de huisarts!",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 4,
+   "level": "A2",
+   "minutes": 9,
+   "skippable": false,
+   "requires": [
+    "1.16"
+   ],
+   "languagePoint": "The imperative (= the stem, same form as *ik*) + softeners *even* and *maar*; the first separable verbs: *opbellen* (to call), *terugbellen* (to call back), *innemen* (to take, of medicine) — when conjugated, the particle (*op, terug, in*) jumps to the **end**",
+   "knm": "The *huisarts* (GP) is the gatekeeper of Dutch healthcare; register with one as soon as you arrive; a specialist needs a referral (*verwijzing*); *huisarts* visits don't count toward your *eigen risico*",
+   "cast": [
+    "Sanne",
+    "Assistente (huisarts)",
+    "Dokter De Boer"
+   ]
+  },
+  {
+   "id": "1.18",
+   "title": "Ik zie hem niet meer!",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 4,
+   "level": "A2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "1.17"
+   ],
+   "languagePoint": "Object pronouns: *me/mij, je/jou, hem, haar, het, ons, jullie, ze/hen* — the form a pronoun takes when it's **not** the subject",
+   "knm": "112 is only for when life is in danger; evenings and weekends send you to the *huisartsenpost* (call first, don't just show up); the ER (*SEH*) is only for real emergencies",
+   "cast": [
+    "Joost",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "1.19",
+   "title": "Zullen we samen gaan?",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 4,
+   "level": "A2",
+   "minutes": 9,
+   "skippable": false,
+   "requires": [
+    "1.18"
+   ],
+   "languagePoint": "Future with *gaan* + infinitive (*Ik ga de medicijnen halen*); *zullen* for offers and suggestions (*Zal ik…? Zullen we…?*)",
+   "knm": "Health insurance (*zorgverzekering*) is mandatory for everyone living in the Netherlands, within 4 months of arriving or becoming eligible; the *basisverzekering* (basic package); *zorgtoeslag* (a government contribution for lower incomes)",
+   "cast": [
+    "Joost",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "1.20",
+   "title": "De rekening",
+   "kind": "ontknoping",
+   "part": 1,
+   "unit": 4,
+   "level": "A2",
+   "minutes": 11,
+   "skippable": false,
+   "requires": [
+    "1.19"
+   ],
+   "languagePoint": null,
+   "knm": "Fines via the **CAK** for staying uninsured; insurers must accept everyone for basic cover; dentist care isn't covered for adults; the *eigen risico* amount ⚠︎",
+   "cast": [
+    "Joost",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "1.21",
+   "title": "Sorry, wat zegt u?",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 5,
+   "level": "A2",
+   "minutes": 9,
+   "skippable": false,
+   "requires": [
+    "1.20"
+   ],
+   "languagePoint": "Keeping a conversation going: *Sorry, wat zegt u? Kunt u dat herhalen? Kunt u langzamer praten? Wat betekent…? Hoe zeg je … in het Nederlands?*; staying in Dutch when people switch to English (*Nederlands graag, ik leer het!*)",
+   "knm": "A bike parked outside the official racks can be removed to the *Fietsdepot*",
+   "cast": [
+    "Operator (politie)",
+    "Sanne",
+    "Joost"
+   ]
+  },
+  {
+   "id": "1.22",
+   "title": "Hij staat niet meer bij het station",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 5,
+   "level": "A2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "1.21"
+   ],
+   "languagePoint": "Prepositions of place (*in, op, aan, bij, voor, achter, naast, tussen, tegenover, onder*) + position verbs: things *staan* (upright), *liggen* (flat), *hangen* (hanging), *zitten* (inside/contained) — Dutch picks one of these instead of just saying *is*",
+   "knm": "Where you may and may not park a bike; station bike garages, often free for the first 24 hours ⚠︎",
+   "cast": [
+    "Sanne",
+    "Medewerker (Fietsdepot)"
+   ]
+  },
+  {
+   "id": "1.23",
+   "title": "De tweede straat links",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 5,
+   "level": "A2",
+   "minutes": 9,
+   "skippable": false,
+   "requires": [
+    "1.22"
+   ],
+   "languagePoint": "Directions: *rechtdoor, linksaf, rechtsaf, oversteken*; ordinal numbers: *eerste, tweede, derde, vierde… twintigste*",
+   "knm": "Getting your bike back from the Fietsdepot: ID, proof it's yours, and a small fee ⚠︎",
+   "cast": [
+    "Joost"
+   ]
+  },
+  {
+   "id": "1.24",
+   "title": "Wat voor fiets is het?",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 5,
+   "level": "A2",
+   "minutes": 9,
+   "skippable": false,
+   "requires": [
+    "1.23"
+   ],
+   "languagePoint": "*wat voor (een)…?* (\"what kind of…?\") vs *welk/welke…?* (\"which (specific) one…?\", matching *de/het* again, lesson 1.6); describing objects by colour, size, brand and condition",
+   "knm": "Report theft online; register your frame number; use two locks",
+   "cast": [
+    "Sanne",
+    "Formulier (politie.nl)"
+   ]
+  },
+  {
+   "id": "1.25",
+   "title": "Een fiets van twintig euro",
+   "kind": "ontknoping",
+   "part": 1,
+   "unit": 5,
+   "level": "A2",
+   "minutes": 11,
+   "skippable": false,
+   "requires": [
+    "1.24"
+   ],
+   "languagePoint": null,
+   "knm": "Buying a stolen bike (*heling*) is itself a crime; always check a second-hand bike's frame number (Stop Heling); traffic rules — lights at night, no phone in your hand while cycling, fines via the **CJIB** ⚠︎; fatbike rules are changing ⚠︎",
+   "cast": [
+    "Joost",
+    "Sanne",
+    "Ingrid",
+    "Website (Stop Heling)"
+   ]
+  },
+  {
+   "id": "1.26",
+   "title": "Wat heb jij gekocht?",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 6,
+   "level": "A2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "1.25"
+   ],
+   "languagePoint": "The perfect tense with *hebben*: *ik heb… gekocht* (participle at the **end**, same \"sandwich\" as modal verbs); regular participles follow ***'t kofschip*** (stem ends in *t, k, f, s, ch, p* → *-t*; otherwise → *-d*); a few common irregulars to just learn (*kopen → gekocht, zien → gezien, doen → gedaan*); months and dates; *… geleden* (\"… ago\")",
+   "knm": "Koningsdag is on 27 April, the King's birthday; the *vrijmarkt* lets anyone sell on the street for the day, no permit needed; the canals fill with orange boats",
+   "cast": [
+    "Sanne",
+    "Thomas"
+   ]
+  },
+  {
+   "id": "1.27",
+   "title": "Hij is weggerend!",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 6,
+   "level": "A2 → B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "1.26"
+   ],
+   "languagePoint": "The perfect tense with *zijn*: movement from A to B and change of state (*gaan, komen, vallen, worden, blijven*) take *zijn* instead of *hebben*; verbs already starting with *be-, ge-, ver-, ont-, her-* skip the extra *ge-* in the participle (*beginnen → begonnen*); the top irregular participles",
+   "knm": "The House of Orange-Nassau, and why everything turns orange on Koningsdag",
+   "cast": [
+    "Joost",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "1.28",
+   "title": "Ik ben boos, want…",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 6,
+   "level": "B1",
+   "minutes": 9,
+   "skippable": false,
+   "requires": [
+    "1.27"
+   ],
+   "languagePoint": "Coordinating conjunctions *en, maar, of, want, dus* — they join two full sentences with **no change in word order**, unlike *dat/omdat* (lesson 1.34)",
+   "knm": "Living together unmarried (*samenwonen*) is completely normal in the Netherlands, with no particular stigma",
+   "cast": [
+    "Sanne",
+    "Joost"
+   ]
+  },
+  {
+   "id": "1.29",
+   "title": "Er ligt een dagboek op het kleed",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 6,
+   "level": "B1",
+   "minutes": 9,
+   "skippable": false,
+   "requires": [
+    "1.28"
+   ],
+   "languagePoint": "***er*** for \"there is / there are\": *er is, er zijn* — and combined with the position verbs from lesson 1.22: *er ligt, er staat, er hangt, er zit*",
+   "knm": "*Koningsnacht*, the party on the evening of 26 April, the night before Koningsdag itself",
+   "cast": [
+    "Thomas",
+    "Sanne",
+    "Joost"
+   ]
+  },
+  {
+   "id": "1.30",
+   "title": "Het dagboek",
+   "kind": "ontknoping",
+   "part": 1,
+   "unit": 6,
+   "level": "B1",
+   "minutes": 11,
+   "skippable": false,
+   "requires": [
+    "1.29"
+   ],
+   "languagePoint": null,
+   "knm": "Constitutional monarchy: the king, the cabinet, and parliament; *Prinsjesdag*; the police vs *handhaving* (BOA)",
+   "cast": [
+    "Thomas",
+    "Joost",
+    "Sanne",
+    "Boa (handhaving)",
+    "Mevrouw Bakker"
+   ]
+  },
+  {
+   "id": "1.31",
+   "title": "Gefeliciteerd met je zoon!",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 7,
+   "level": "B1",
+   "minutes": 9,
+   "skippable": false,
+   "requires": [
+    "1.30"
+   ],
+   "languagePoint": "Diminutives: *-je, -tje, -pje, -etje, -kje* — and every diminutive, whatever the original word's gender, is a ***het***-word (a rule you've already been using since lesson 1.6)",
+   "knm": "The *kringverjaardag* (chairs in a circle): congratulate the birthday person **and** their close family; arrive on time; greet with 1 or 3 kisses, or a handshake, depending on how well you know someone",
+   "cast": [
+    "Priya"
+   ]
+  },
+  {
+   "id": "1.32",
+   "title": "Lisa is slimmer",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 7,
+   "level": "B1",
+   "minutes": 9,
+   "skippable": false,
+   "requires": [
+    "1.31"
+   ],
+   "languagePoint": "Comparatives and superlatives: *groter, het grootst* · irregulars *beter/best, meer/meest, minder/minst* · ***dan*, never *als*,** for comparisons (*groter **dan** jij*, not *groter als jij*) · *even … als* for equality",
+   "knm": "Dutch directness: a blunt comparison often isn't meant as rude — it's just how an opinion gets stated",
+   "cast": [
+    "Priya"
+   ]
+  },
+  {
+   "id": "1.33",
+   "title": "Ik drink liever thee",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 7,
+   "level": "B1",
+   "minutes": 9,
+   "skippable": false,
+   "requires": [
+    "1.32"
+   ],
+   "languagePoint": "*graag / liever / het liefst* (lesson 1.32's irregular comparative, now put to use); *vinden* for opinions (*Hoe vind je…? Ik vind het lekker*); *houden van* for a general liking",
+   "knm": "*Drop, haring, bitterballen, stroopwafels* — foods you'll be offered constantly; the real difference between *lekker, leuk* and *gezellig*",
+   "cast": [
+    "Priya"
+   ]
+  },
+  {
+   "id": "1.34",
+   "title": "Ik denk dat ze jaloers is",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 7,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "1.33"
+   ],
+   "languagePoint": "Subclauses with *dat* and *omdat*: **the verb (or the whole verb cluster) moves to the end** of its own clause · *omdat* vs *want* — same meaning, different word order",
+   "knm": "Saying what you think about someone — kindly, and usually directly to trusted people, not behind their back in a harmful way",
+   "cast": [
+    "Priya"
+   ]
+  },
+  {
+   "id": "1.35",
+   "title": "Priya zegt het gewoon",
+   "kind": "ontknoping",
+   "part": 1,
+   "unit": 7,
+   "level": "B1",
+   "minutes": 11,
+   "skippable": false,
+   "requires": [
+    "1.34"
+   ],
+   "languagePoint": null,
+   "knm": "Article 1 of the Grondwet: equal treatment under the law; discrimination is illegal; you are free to choose your own partner",
+   "cast": [
+    "Priya"
+   ]
+  },
+  {
+   "id": "1.36",
+   "title": "Wie heeft er luizen?",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 8,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "1.35"
+   ],
+   "languagePoint": "Simple past of regular (\"weak\") verbs: stem + **-te** or **-de** — the 't kofschip test again, now for the simple past instead of the perfect tense (lesson 1.26)",
+   "knm": "Lice checks (*luizencontrole*) after every school holiday, done by volunteer parents (*luizenouders*) — a routine, not a scandal",
+   "cast": [
+    "Emre"
+   ]
+  },
+  {
+   "id": "1.37",
+   "title": "De juf was ziek",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 8,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "1.36"
+   ],
+   "languagePoint": "Simple past of the most common **irregular** (\"strong\") verbs: *was/waren, had, ging, kwam, zag, zei, deed, kon, moest, wist, vond* — no -te/-de, just learn the forms",
+   "knm": "Basisschool runs *groep 1–8*; teachers are *juf* or *meester* + first name; Amstelveen has unusually many international schools alongside the regular Dutch school around the corner",
+   "cast": [
+    "Emre"
+   ]
+  },
+  {
+   "id": "1.38",
+   "title": "Als hij koorts heeft, blijft hij thuis",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 8,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "1.37"
+   ],
+   "languagePoint": "***Als*** (if/when, recurring) and ***toen*** (when, one specific past moment) as subclause conjunctions — verb to the end of the *als/toen*-clause, **and** when that clause comes first, the main clause's verb jumps right after the comma (inversion)",
+   "knm": "Call the school before class starts (usually before 8:30) if your child is sick; lunchtime supervision (*TSO*) and after-school care (*BSO*)",
+   "cast": [
+    "Emre"
+   ]
+  },
+  {
+   "id": "1.39",
+   "title": "Weet jij of hij luizen heeft?",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 8,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "1.38"
+   ],
+   "languagePoint": "Indirect questions: *of / waar / wie / waarom / hoe lang…* + verb (cluster) to the **end**; ***weten*** (to know a fact) vs ***kennen*** (to know/be familiar with a person or thing)",
+   "knm": "The short *10-minutengesprek* (parent–teacher meeting); official school-parent communication increasingly runs through a dedicated app (like Social Schools or Parro) — separate from the informal WhatsApp group where the real gossip happens",
+   "cast": [
+    "Emre"
+   ]
+  },
+  {
+   "id": "1.40",
+   "title": "De leerplichtambtenaar",
+   "kind": "ontknoping",
+   "part": 1,
+   "unit": 8,
+   "level": "B1",
+   "minutes": 11,
+   "skippable": false,
+   "requires": [
+    "1.39"
+   ],
+   "languagePoint": null,
+   "knm": "Compulsory schooling (*leerplicht*) 5–16, plus *kwalificatieplicht* to 18; holidays only in official school holidays, or risk a fine from the *leerplichtambtenaar*; leave for a religious holiday (e.g. *Suikerfeest*) is allowed if requested in advance; the parent contribution (*ouderbijdrage*) is always voluntary",
+   "cast": [
+    "Emre"
+   ]
+  },
+  {
+   "id": "1.41",
+   "title": "Het regent, hoor!",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 9,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "1.40"
+   ],
+   "languagePoint": "Weather with impersonal ***het***: *het regent / waait / vriest*, *het is [temperatuur/weer]* · the basics of three particles: ***hoor*** (reassuring) · ***toch*** (checking, or \"anyway\") · ***nou*** (a loose \"well\")",
+   "knm": "Weather is constant, normal small talk · everyone checks Buienradar · always carry a raincoat, especially near the coast",
+   "cast": [
+    "Sanne",
+    "Joost"
+   ]
+  },
+  {
+   "id": "1.42",
+   "title": "Ik sta al een uur te wachten",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 9,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "1.41"
+   ],
+   "languagePoint": "Two ways to say \"right now, in the middle of it\": ***aan het*** + infinitive (general) · ***staan/zitten/liggen/lopen*** + ***te*** + infinitive (specific to your posture or mode — standing, sitting, lying, walking around)",
+   "knm": "NS and train disruptions (*storingen*); checking in/out with an OV-chipkaart or OVpay; Amstelveen has no train station of its own",
+   "cast": [
+    "Priya",
+    "Joost",
+    "Daan"
+   ]
+  },
+  {
+   "id": "1.43",
+   "title": "Twee kaartjes? Ik heb er al twee",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 9,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "1.42"
+   ],
+   "languagePoint": "***Er*** for quantity: *ik heb er twee* (\"I have two **of them**\") · ***om … te*** + infinitive for purpose: *om het Mauritshuis te zien* (\"in order to see the Mauritshuis\")",
+   "knm": "Amsterdam is the capital; Den Haag is the actual seat of government; 12 provinces; the Randstad; much of the country lies below sea level",
+   "cast": [
+    "Sanne",
+    "Joost",
+    "Daan",
+    "Priya"
+   ]
+  },
+  {
+   "id": "1.44",
+   "title": "En toen?",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 9,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "1.43"
+   ],
+   "languagePoint": "Telling a story in order: ***eerst, daarna, toen, uiteindelijk*** · freely mixing the simple past and the perfect tense within one story, now that you have both",
+   "knm": "Splitting the bill precisely is completely normal; *Tikkie*, the near-universal payment-request app",
+   "cast": [
+    "Mevrouw Bakker",
+    "Daan"
+   ]
+  },
+  {
+   "id": "1.45",
+   "title": "De Tikkie",
+   "kind": "ontknoping",
+   "part": 1,
+   "unit": 9,
+   "level": "B1",
+   "minutes": 11,
+   "skippable": false,
+   "requires": [
+    "1.44"
+   ],
+   "languagePoint": null,
+   "knm": "Paying your own share is completely normal, even on a date; Dutch directness; *doe normaal*",
+   "cast": [
+    "Priya",
+    "Sanne",
+    "Joost",
+    "Daan"
+   ]
+  },
+  {
+   "id": "1.46",
+   "title": "Laten we lootjes trekken!",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 10,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "1.45"
+   ],
+   "languagePoint": "Making and answering suggestions: ***Laten we…*** (let's…) · ***Wat dacht je van…?*** (what do you think of…?) · *Zullen we…?* (review, lesson 1.19) · answers: ***Goed idee! · Prima. · Mij best. · Liever niet.***",
+   "knm": "Sinterklaas arrives via a televised *intocht* in mid-November, by boat; children put out a shoe; adults draw lots (*lootjes*) with an agreed price limit",
+   "cast": [
+    "Ingrid",
+    "Sanne",
+    "Priya"
+   ]
+  },
+  {
+   "id": "1.47",
+   "title": "Die is te duur",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 10,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "1.46"
+   ],
+   "languagePoint": "Shopping phrases: *Ik zoek…, Heeft u dit ook in het blauw?, Kan ik dit ruilen?* · referring back to something already named: a **de**-word becomes ***hij / die***, a **het**-word becomes ***het / dat*** · ***te*** + adjective (*te duur*) · ***niet … genoeg*** (*niet grappig genoeg*)",
+   "knm": "Always keep the receipt (*bonnetje*) to exchange a gift; a gift card (*cadeaubon*) is a completely normal present here",
+   "cast": [
+    "Sanne",
+    "Verkoopster"
+   ]
+  },
+  {
+   "id": "1.48",
+   "title": "Ik heb het zelf ingepakt",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 10,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "1.47"
+   ],
+   "languagePoint": "Perfect tense of **separable verbs**: the *ge-* goes in the **middle** — *inpakken → ingepakt, ophalen → opgehaald, uitzoeken → uitgezocht* · review: verbs with *be-/ver-/ont-/her-* skip the extra *ge-* (lesson 1.27) — *betaald, verstopt, vergeten, herkend*",
+   "knm": "The *surprise*: an elaborate, often handmade disguise built around the actual gift — a distinctly adult Sinterklaas custom",
+   "cast": [
+    "Sanne",
+    "Joost",
+    "Priya"
+   ]
+  },
+  {
+   "id": "1.49",
+   "title": "Ik ook niet!",
+   "kind": "lesson",
+   "part": 1,
+   "unit": 10,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "1.48"
+   ],
+   "languagePoint": "Agreeing and contradicting: ***ik ook*** (me too) / ***ik ook niet*** (me neither) · ***wel*** and ***jawel*** to contradict a negative statement (*Je hebt geen gedicht. — Jawel!*) · ***welles-nietes*** (the \"yes-it-is, no-it-isn't\" back-and-forth)",
+   "knm": "The Sinterklaas poem: it rhymes, it's signed \"Sint\", and it teases kindly — the gentler, funnier the dig, the better",
+   "cast": [
+    "Mevrouw Bakker",
+    "Sanne",
+    "Joost"
+   ]
+  },
+  {
+   "id": "1.50",
+   "title": "Pakjesavond",
+   "kind": "ontknoping",
+   "part": 1,
+   "unit": 10,
+   "level": "B1",
+   "minutes": 11,
+   "skippable": false,
+   "requires": [
+    "1.49"
+   ],
+   "languagePoint": null,
+   "knm": "5 December vs Christmas (two separate, differently-weighted holidays); New Year's Eve and *oliebollen*; stricter fireworks rules ⚠︎; *Zwarte Piet* → mostly *roetveegpieten* now, after a long national debate",
+   "cast": [
+    "Ingrid",
+    "Lotte",
+    "Joost",
+    "Mert",
+    "Elif",
+    "Emre"
+   ]
+  },
+  {
+   "id": "1.51",
+   "title": "Examen A2: oefenen met Priya",
+   "kind": "exam",
+   "part": 1,
+   "unit": 10,
+   "level": "A2 → B1",
+   "minutes": 12,
+   "skippable": false,
+   "requires": [
+    "1.50"
+   ],
+   "languagePoint": null,
+   "knm": "A KNM-style sample across all 8 themes (Wonen, Instanties, Werk en inkomen, Gezondheid en zorg, Geschiedenis en geografie, Staatsinrichting en rechtsstaat, Omgangsvormen/waarden en normen, Onderwijs en opvoeding) · the *inburgeringsexamen* is actually a set of **separate** exams: reading, listening, writing, speaking, KNM, and MAP (a work-orientation portfolio) ⚠︎",
+   "cast": [
+    "Priya",
+    "NS omroepster"
+   ]
+  },
+  {
+   "id": "2.1",
+   "title": "De muur die zwart wordt",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 1,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "1.51"
+   ],
+   "languagePoint": "Relative clauses with ***die*** (de-word) / ***dat*** (het-word) — introducing extra information about a noun, with the verb pushed to the **end** of the clause, just like *dat/omdat* (lesson 1.34)",
+   "knm": "The landlord pays for major repairs; the tenant only for small, everyday maintenance",
+   "cast": [
+    "Sanne",
+    "Mevrouw Bakker"
+   ]
+  },
+  {
+   "id": "2.2",
+   "title": "Daar kan ik niets aan doen",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 1,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.1"
+   ],
+   "languagePoint": "Fixed verb + preposition combinations (*wachten op, reageren op, klagen over, zorgen voor, zich ergeren aan*) · referring to a **thing** (never a person) with ***er / daar / waar*** + that same preposition, split across the sentence: *daar kan ik niets **aan** doen*, *daar weet hij niks **van***, *waar wacht je **op**?*",
+   "knm": "Basic ventilation is the tenant's job, but \"just ventilate more\" doesn't excuse a landlord from fixing an actual building defect",
+   "cast": [
+    "Kees Visser",
+    "Mevrouw Bakker",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "2.3",
+   "title": "Je hoeft niet te verhuizen",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 1,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.2"
+   ],
+   "languagePoint": "***Te*** + infinitive directly after certain verbs — *proberen te, beginnen te, vergeten te* (no *om* needed, unlike a purpose clause) · ***hoeven niet te*** — the real negative of *moeten*: *je hoeft dit niet te doen* ≠ *je moet dit niet doen*",
+   "knm": "A landlord can't just ask you to move out; a permanent contract is the strongest form of tenant protection (the norm is shifting ⚠︎)",
+   "cast": [
+    "Kees Visser",
+    "Mevrouw Bakker",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "2.4",
+   "title": "Geachte heer Visser",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 1,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.3"
+   ],
+   "languagePoint": "Formal email structure: ***u*** throughout, ***Geachte heer/mevrouw [achternaam],*** to open, ***Met vriendelijke groet,*** to close · politeness with ***zou***: ***Zou u … kunnen …?*** (\"Could you possibly…?\")",
+   "knm": "A formal complaint letter — exactly the kind of writing task the inburgering/NT2 exam asks for",
+   "cast": [
+    "Mevrouw Bakker",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "2.5",
+   "title": "De huurcommissie",
+   "kind": "ontknoping",
+   "part": 2,
+   "unit": 1,
+   "level": "B1",
+   "minutes": 11,
+   "skippable": false,
+   "requires": [
+    "2.4"
+   ],
+   "languagePoint": null,
+   "knm": "The Huurcommissie (an independent, binding rent-dispute body); the WWS points system, which caps legal rent; *huurtoeslag*; social housing vs the free sector",
+   "cast": [
+    "Voorzitter Huurcommissie",
+    "Kees Visser",
+    "Mevrouw Bakker",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "2.6",
+   "title": "Ingrid zei dat…",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 2,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.5"
+   ],
+   "languagePoint": "Reported speech: ***zeggen / vragen / vertellen*** + ***dat / of*** — and the pronoun that shifts when you repeat someone else's words (*\"ik ga\" → hij zei dat **hij** ging*)",
+   "knm": "A works council (*ondernemingsraad*, OR) must legally be consulted before a reorganisation — not just informed after the fact",
+   "cast": [
+    "Emre",
+    "Lotte",
+    "Ingrid"
+   ]
+  },
+  {
+   "id": "2.7",
+   "title": "Er schijnen ontslagen te vallen",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 2,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.6"
+   ],
+   "languagePoint": "Hearsay vs evidence, three verbs: ***schijnen te*** (apparently, unverified hearsay) · ***lijken (te)*** (seems, based on an impression) · ***blijken (dat/te)*** (turns out, now confirmed)",
+   "knm": "Dismissal needs prior permission from UWV (economic reasons) or a ruling from the *kantonrechter* (personal reasons); severance pay (*transitievergoeding*)",
+   "cast": [
+    "Bram",
+    "Lotte",
+    "Ingrid"
+   ]
+  },
+  {
+   "id": "2.8",
+   "title": "Het idee werd door Lotte gepresenteerd?!",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 2,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.7"
+   ],
+   "languagePoint": "The **passive voice**, present and past: ***wordt/werd*** + participle (+ ***door*** + whoever did it) — finally legal, after dozens of lessons quietly avoiding it",
+   "knm": "The annual *functioneringsgesprek* (performance/development conversation) — a two-way dialogue, not a one-sided verdict",
+   "cast": [
+    "Emre",
+    "Lotte",
+    "Ingrid"
+   ]
+  },
+  {
+   "id": "2.9",
+   "title": "Dat is toch mijn idee!",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 2,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.8"
+   ],
+   "languagePoint": "The particle ***toch***, all 4 faces: **contrast** (\"still/anyway\", lesson 1.41) · **checking** (\"…right?\", lesson 1.41) · **reproach** (\"I told you so!\" — new) · **surprise** (\"it actually happened?!\" — new)",
+   "knm": "Dutch directness: conflicts get discussed openly, promptly, and without excessive drama",
+   "cast": [
+    "Lotte",
+    "Ingrid"
+   ]
+  },
+  {
+   "id": "2.10",
+   "title": "Het gesprek met Ingrid",
+   "kind": "ontknoping",
+   "part": 2,
+   "unit": 2,
+   "level": "B1",
+   "minutes": 11,
+   "skippable": false,
+   "requires": [
+    "2.9"
+   ],
+   "languagePoint": null,
+   "knm": "Temporary vs permanent contracts and the chain rule (*ketenregeling*) ⚠︎; collective agreements (CAO); unemployment benefit (WW) via UWV",
+   "cast": [
+    "Ingrid",
+    "Lotte",
+    "Emre",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "2.11",
+   "title": "Het advies en de toets",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 3,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.10"
+   ],
+   "languagePoint": "*De/het* **patterns**, after 50+ lessons of memorising case by case: words ending in ***-ing*** or ***-heid*** → **de** · words ending in ***-je*** (already known, 1.31) ***, -ment, -isme*** or starting with ***ge-, be-, ver-*** → **het** · a **compound noun** takes the gender of its **last part**",
+   "knm": "The groep 8 school advice comes in two stages: a provisional advice first, then the final one by 24 March ⚠︎",
+   "cast": [
+    "Elif",
+    "Emre"
+   ]
+  },
+  {
+   "id": "2.12",
+   "title": "We moesten… we mochten niet…",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 3,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.11"
+   ],
+   "languagePoint": "Modal verbs in the past, the rest of the set: ***hoefde*** (didn't need to) · ***mocht*** (was allowed to) · ***wilde*** (wanted to) — joining *moest/kon* (already yours since lesson 1.37) and *zou* (already yours since 2.4)",
+   "knm": "The *doorstroomtoets*, taken in February since 2024 — scheduled so the school advice can only move **up**, never down",
+   "cast": [
+    "Elif",
+    "Emre"
+   ]
+  },
+  {
+   "id": "2.13",
+   "title": "Probeer het maar eens",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 3,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.12"
+   ],
+   "languagePoint": "The softening particle ***eens*** (\"just\", inviting someone to try) — joining *even/maar* (already yours since lesson 1.17) — and **combining particles**: *Kom eens even hier.*",
+   "knm": "Dutch parenting tends to favour encouraging independence and collaborative language over strict command-and-obey discipline",
+   "cast": [
+    "Emre"
+   ]
+  },
+  {
+   "id": "2.14",
+   "title": "Ten eerste… kortom",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 3,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.13"
+   ],
+   "languagePoint": "Structuring a short presentation: ***ten eerste*** (firstly) · ***daarnaast*** (in addition) · ***bovendien*** (moreover) · ***ten slotte*** (finally) · ***kortom*** (in short, summing up)",
+   "knm": "Dutch secondary and tertiary tracks: VMBO/HAVO/VWO → MBO/HBO/WO",
+   "cast": [
+    "Elif"
+   ]
+  },
+  {
+   "id": "2.15",
+   "title": "Het gesprek met de juf",
+   "kind": "ontknoping",
+   "part": 2,
+   "unit": 3,
+   "level": "B1",
+   "minutes": 11,
+   "skippable": false,
+   "requires": [
+    "2.14"
+   ],
+   "languagePoint": null,
+   "knm": "Compulsory schooling and the qualification duty (review, 1.40); student finance (DUO); the parents' council (MR)",
+   "cast": [
+    "Juf",
+    "Emre",
+    "Elif",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "2.16",
+   "title": "Ik vind het belangrijk dat…",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 4,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.15"
+   ],
+   "languagePoint": "Giving an opinion: ***ik vind dat, volgens mij, ik ben het (niet) eens met, daar heb je gelijk in*** · ***het*** pointing ahead to a *dat*-clause: *ik vind **het** belangrijk **dat** we het park behouden*",
+   "knm": "The gemeente: an elected council, an appointed mayor, a college of mayor and aldermen (*B&W*); volunteering is everywhere",
+   "cast": [
+    "Wim"
+   ]
+  },
+  {
+   "id": "2.17",
+   "title": "Hoewel Thomas aardig lijkt…",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 4,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.16"
+   ],
+   "languagePoint": "Four new subclause conjunctions, same verb-final mechanics as *dat/omdat* (1.34): ***hoewel*** (although) · ***zodat*** (so that, a result) · ***doordat*** (because of the fact that — a cause, vs *omdat*'s more general reason) · ***tenzij*** (unless)",
+   "knm": "Non-EU residents can vote in municipal elections after 5 years of legal residence",
+   "cast": [
+    "Thomas",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "2.18",
+   "title": "Als ik burgemeester was…",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 4,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.17"
+   ],
+   "languagePoint": "***Zou/zouden*** for **advice** (*ik zou…*) and **hypotheticals** (*als ik … was, zou ik…*) — finally legal, after dozens of forward-reference tags across both Parts pointing here",
+   "knm": "The right to demonstrate (Grondwet art. 9 — notify the gemeente in advance, no permission needed); freedom of expression (art. 7)",
+   "cast": [
+    "Joost",
+    "Sanne",
+    "Priya",
+    "Mevrouw Bakker"
+   ]
+  },
+  {
+   "id": "2.19",
+   "title": "Joost moet voorkomen",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 4,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.18"
+   ],
+   "languagePoint": "***Laten*** + infinitive (\"to have/get someone to…\") · the **double infinitive** in the perfect tense: *hij heeft **moeten** wachten*, *ik heb een advocaat **laten** bellen* — the modal (or *laten*) stays an infinitive itself, stacked with the other one",
+   "knm": "Rule of law: the Public Prosecution Service (OM), judges, the right to a lawyer, innocent until proven guilty; community service (*taakstraf*)",
+   "cast": [
+    "Joost"
+   ]
+  },
+  {
+   "id": "2.20",
+   "title": "Stemmen!",
+   "kind": "ontknoping",
+   "part": 2,
+   "unit": 4,
+   "level": "B1",
+   "minutes": 11,
+   "skippable": false,
+   "requires": [
+    "2.19"
+   ],
+   "languagePoint": null,
+   "knm": "Tweede Kamer (150 seats) and Eerste Kamer (75); cabinet and coalition; the King's largely symbolic role; separation of powers; the Grondwet",
+   "cast": [
+    "Sanne",
+    "Mevrouw Bakker",
+    "Joost",
+    "Priya",
+    "Thomas",
+    "Wim"
+   ]
+  },
+  {
+   "id": "2.21",
+   "title": "Hij had het nooit ingevuld",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 5,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.20"
+   ],
+   "languagePoint": "The **past perfect**: ***had/was*** + participle — for something that had already happened before another past moment: *hij **had** het nooit **ingevuld***, finally legal after many forward-reference tags",
+   "knm": "The Belastingdienst's unmistakable blue envelope; the income tax return is due before 1 May",
+   "cast": [
+    "Joost",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "2.22",
+   "title": "Vergeet niet het formulier in te vullen",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 5,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.21"
+   ],
+   "languagePoint": "Separable verbs stay **joined** as one word, at the end, inside a subclause: ***omdat hij het niet invulde*** (not *vulde … in*) · reviewed alongside *te* splitting a separable verb in the middle: ***in te vullen*** (lessons 2.3/2.19)",
+   "knm": "DigiD — never share your code, not even with people helping you · the MijnOverheid message box",
+   "cast": [
+    "Joost",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "2.23",
+   "title": "Nadat hij op de link had geklikt…",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 5,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.22"
+   ],
+   "languagePoint": "Six more subclause conjunctions, all the same \"verb, verb\" mechanics as *als* (1.38): ***voordat*** (before) · ***nadat*** (after) · ***zodra*** (as soon as) · ***terwijl*** (while) · ***totdat*** (until) · ***sinds*** (since)",
+   "knm": "Phishing: the government never asks for codes or payment by text; the Fraudehelpdesk",
+   "cast": [
+    "Joost"
+   ]
+  },
+  {
+   "id": "2.24",
+   "title": "Daarom moet je altijd checken",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 5,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.23"
+   ],
+   "languagePoint": "Linking adverbs that trigger inversion when they open a sentence: ***daarom*** (that's why) · ***dus*** (so) · ***toch*** (still/yet) · ***daarna*** (after that) · ***bovendien*** (moreover) · ***anders*** (otherwise — new)",
+   "knm": "Reporting fraud to the police; freelancers (*zzp'ers*) must register with the KVK and file VAT every quarter",
+   "cast": [
+    "Joost",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "2.25",
+   "title": "Hulp bij geldzaken",
+   "kind": "ontknoping",
+   "part": 2,
+   "unit": 5,
+   "level": "B1",
+   "minutes": 11,
+   "skippable": false,
+   "requires": [
+    "2.24"
+   ],
+   "languagePoint": null,
+   "knm": "*Toeslagen* — report income changes!; het Juridisch Loket; debt help from the gemeente; *antikraak* is cheap but gives almost no tenant protection",
+   "cast": [
+    "Joost",
+    "Sanne",
+    "Priya"
+   ]
+  },
+  {
+   "id": "2.26",
+   "title": "Toen mijn moeder jong was",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 6,
+   "level": "B1",
+   "minutes": 11,
+   "skippable": false,
+   "requires": [
+    "2.25"
+   ],
+   "languagePoint": "Telling a sustained story: Dutch mostly stays in the **simple past** once it's \"in story mode\" (unlike casual remarks about one discrete past fact, which often reach for the perfect tense) · ***toen*** (when, one moment) vs ***als*** (when/if, repeatable) vs ***wanneer*** (when, mainly in questions)",
+   "knm": "WWII: the occupation, 1940–45; the February Strike in Amsterdam (1941); the *Hongerwinter*",
+   "cast": [
+    "Mevrouw Bakker"
+   ]
+  },
+  {
+   "id": "2.27",
+   "title": "De brug werd opgeblazen",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 6,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.26"
+   ],
+   "languagePoint": "The **passive perfect**: ***is/was*** + participle, for a lasting result (*de brug **is herbouwd***) — distinct from the passive past *werd* + participle (2.8, one moment) · the ***er*-passive**, for an action with no named subject: ***er werd gefeest***",
+   "knm": "The 1953 flood disaster (*Watersnoodramp*) and the Delta Works",
+   "cast": [
+    "Wim"
+   ]
+  },
+  {
+   "id": "2.28",
+   "title": "Het meisje met wie ze haar kamer deelde",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 6,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.27"
+   ],
+   "languagePoint": "Relative clauses with a preposition: for a **thing**, fuse *waar* + preposition — ***waarin, waarmee, waarover*** · for a **person**, keep *wie* + preposition separate — ***met wie, aan wie***",
+   "knm": "The persecution of Dutch Jews; people in hiding (*onderduikers*); Anne Frank's hiding place on the Prinsengracht; *Mokum* and other Yiddish words in Amsterdam Dutch",
+   "cast": [
+    "Mevrouw Bakker",
+    "Wim"
+   ]
+  },
+  {
+   "id": "2.29",
+   "title": "Hij woont hier al zestig jaar",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 6,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.28"
+   ],
+   "languagePoint": "A small cluster of time words: ***al*** (already) · ***nog*** (still) · ***pas*** (only, not until) · ***nog niet*** (not yet) · ***niet meer*** (no longer) · ***geen … meer*** (no more) · *sinds* (since, review 2.23)",
+   "knm": "Guest-worker agreements with Turkey (1964) and Morocco (1969); Suriname's independence (1975); Indonesia; *Keti Koti* (1 July)",
+   "cast": [
+    "Hasan"
+   ]
+  },
+  {
+   "id": "2.30",
+   "title": "4 mei",
+   "kind": "ontknoping",
+   "part": 2,
+   "unit": 6,
+   "level": "B1",
+   "minutes": 11,
+   "skippable": false,
+   "requires": [
+    "2.29"
+   ],
+   "languagePoint": null,
+   "knm": "4 May Remembrance Day (two minutes of silence at 20:00; the national ceremony on the Dam); 5 May Liberation Day; the Golden Age, the VOC, and the history of slavery",
+   "cast": [
+    "Joost",
+    "Mevrouw Bakker",
+    "Wim",
+    "Sanne",
+    "Priya"
+   ]
+  },
+  {
+   "id": "2.31",
+   "title": "Ik werk al vijf jaar als barman",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 7,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.30"
+   ],
+   "languagePoint": "***als*** = \"as\" (a role or function: *Ik werk als barman*) — a third job for a familiar word, next to *if/when* (1.38) and comparison (1.32) · ***al / sinds* + PRESENT tense**, for something that started in the past and is still true now (*Ik werk hier al vijf jaar*, not a perfect tense) · ***ervaring hebben met, goed zijn in***",
+   "knm": "The Dutch CV: short and factual; a photo, date of birth and marital status are optional; vacancies on werk.nl (UWV)",
+   "cast": [
+    "Joost",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "2.32",
+   "title": "Hierbij solliciteer ik naar…",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 7,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.31"
+   ],
+   "languagePoint": "The motivation letter's fixed shape and phrases: ***Met veel interesse las ik uw vacature voor…, Hierbij solliciteer ik naar de functie van…, Graag licht ik dit toe in een gesprek*** — built on *Geachte…/Met vriendelijke groet* and polite *zou u … kunnen* (both review, 2.4)",
+   "knm": "Open applications; using your network (*een kruiwagen*)",
+   "cast": [
+    "Mevrouw Bakker",
+    "Joost"
+   ]
+  },
+  {
+   "id": "2.33",
+   "title": "Zou u mij kunnen vertellen of…?",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 7,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.32"
+   ],
+   "languagePoint": "Polite indirect questions in formal speech: ***Zou u mij kunnen vertellen of…?, Ik vroeg me af of…, Weet u misschien wanneer…?*** — combining polite *zou … kunnen* (review, 2.4) with indirect-question word order, verb at the end (review, 1.39)",
+   "knm": "Temp agencies (*uitzendbureaus*); phoning an employer",
+   "cast": [
+    "Joost"
+   ]
+  },
+  {
+   "id": "2.34",
+   "title": "Ik hoor ze lachen",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 7,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.33"
+   ],
+   "languagePoint": "Verbs + a **bare infinitive** (no *te*): ***zien / horen / voelen*** + infinitive (*Ik hoor ze lachen*) and ***gaan / komen / blijven*** + infinitive (*Ga zitten. Blijf staan.*) — contrast with ***zitten te*** + infinitive for an ongoing action (review, 1.42)",
+   "knm": "Job interview norms; an employer may not ask about pregnancy, religion, or plans for children",
+   "cast": [
+    "Joost"
+   ]
+  },
+  {
+   "id": "2.35",
+   "title": "Aangenomen!",
+   "kind": "ontknoping",
+   "part": 2,
+   "unit": 7,
+   "level": "B1",
+   "minutes": 12,
+   "skippable": false,
+   "requires": [
+    "2.34"
+   ],
+   "languagePoint": null,
+   "knm": "The employment contract; the statutory minimum wage ⚠︎; the payslip (*loonstrook*); the payroll tax credit (*loonheffingskorting*) applies at one employer only",
+   "cast": [
+    "Joost",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "2.36",
+   "title": "Uiterlijk 15 juni",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 8,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.35"
+   ],
+   "languagePoint": "Deadline and time language: ***binnen, over, uiterlijk, per, tijdens, na afloop, vóór***",
+   "knm": "Clubs and associations (*verenigingen*) are run by volunteers; the membership fee (*contributie*)",
+   "cast": [
+    "Wim",
+    "Mevrouw Bakker"
+   ]
+  },
+  {
+   "id": "2.37",
+   "title": "Het is niet toegestaan om…",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 8,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.36"
+   ],
+   "languagePoint": "Formal rule language: ***dienen te, het is (niet) toegestaan om, verplicht, verboden***; general subjects ***men / je / ze***",
+   "knm": "Reading official rules and regulations",
+   "cast": [
+    "Wim"
+   ]
+  },
+  {
+   "id": "2.38",
+   "title": "Ik stel voor dat we stemmen",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 8,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.37"
+   ],
+   "languagePoint": "Meeting language: ***Ik stel voor dat…, Mag ik even reageren?, Ik wil graag iets toevoegen, Daar ben ik het (niet) mee eens, Laten we…***",
+   "knm": "The general members' meeting (*ALV*) decides — by majority, but preferably by consensus",
+   "cast": [
+    "Wim",
+    "Gerrit",
+    "Els",
+    "Mevrouw Bakker"
+   ]
+  },
+  {
+   "id": "2.39",
+   "title": "Wim zal wel verliefd zijn",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 8,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.38"
+   ],
+   "languagePoint": "Degrees of certainty in the present: ***zal wel, vast, waarschijnlijk, misschien, ik denk het wel / niet***",
+   "knm": "Volunteering (*vrijwilligerswerk*) as a normal part of Dutch life",
+   "cast": [
+    "Sanne",
+    "Joost",
+    "Priya",
+    "Els"
+   ]
+  },
+  {
+   "id": "2.40",
+   "title": "De ALV",
+   "kind": "ontknoping",
+   "part": 2,
+   "unit": 8,
+   "level": "B1",
+   "minutes": 12,
+   "skippable": false,
+   "requires": [
+    "2.39"
+   ],
+   "languagePoint": null,
+   "knm": "Freedom of association (art. 8 of the Grondwet); taking part in your neighbourhood",
+   "cast": [
+    "De voorzitter (Meijer)",
+    "Gerrit",
+    "Wim",
+    "Mevrouw Bakker",
+    "Els",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "2.41",
+   "title": "Ik zeg het gewoon",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 9,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.40"
+   ],
+   "languagePoint": "Particles ***gewoon / eigenlijk / wel*** for contrast and hedging (*Hij is wel lief, maar…*)",
+   "knm": "Living together; a cohabitation contract (*samenlevingscontract*)",
+   "cast": [
+    "Sanne"
+   ]
+  },
+  {
+   "id": "2.42",
+   "title": "Ik ben zo boos op hem!",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 9,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.41"
+   ],
+   "languagePoint": "Fixed prepositions with adjectives and *zich*-verbs: ***boos op, jaloers op, bang voor, trots op, verliefd op***; ***zich zorgen maken over, zich schamen voor***",
+   "knm": "Privacy: sharing screenshots and other people's photos",
+   "cast": [
+    "Joost",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "2.43",
+   "title": "De aap komt uit de mouw",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 9,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.42"
+   ],
+   "languagePoint": "Idioms of gossip and discovery: ***uit de school klappen, met de deur in huis vallen, door de mand vallen, de aap komt uit de mouw, de kat uit de boom kijken***",
+   "knm": "*Eerlijk duurt het langst*: honesty as a value",
+   "cast": [
+    "Priya"
+   ]
+  },
+  {
+   "id": "2.44",
+   "title": "Hij zou al maanden online zijn",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 9,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.43"
+   ],
+   "languagePoint": "***Zou*** for hearsay (\"allegedly,\" reporting an unconfirmed claim) — a new job for a familiar word, next to polite *zou* (2.4) and hypothetical/advice *zou* (2.18) · ***alsof*** (\"as if,\" verb at the end: *Hij doet alsof…*)",
+   "knm": "Fake profiles and online dating scams",
+   "cast": [
+    "Priya"
+   ]
+  },
+  {
+   "id": "2.45",
+   "title": "De catfish",
+   "kind": "ontknoping",
+   "part": 2,
+   "unit": 9,
+   "level": "B1",
+   "minutes": 12,
+   "skippable": false,
+   "requires": [
+    "2.44"
+   ],
+   "languagePoint": null,
+   "knm": "Identity fraud → report to the police; marriage / registered partnership / cohabitation contract; equal rights; same-sex marriage since 2001",
+   "cast": [
+    "Priya",
+    "Daan"
+   ]
+  },
+  {
+   "id": "2.46",
+   "title": "Iets leuks voor de baby",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 10,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.45"
+   ],
+   "languagePoint": "***iemand, niemand, iedereen, alles, niets, allemaal, sommige, beide/allebei*** · ***iets / niets + -s*** (*iets leuks, niets speciaals*)",
+   "knm": "*Beschuit met muisjes*; visiting a new baby (short, by appointment)",
+   "cast": [
+    "Priya",
+    "Joost",
+    "Wim",
+    "Mevrouw Bakker",
+    "Sanne",
+    "Thomas"
+   ]
+  },
+  {
+   "id": "2.47",
+   "title": "Ze ergeren zich aan elkaar",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 10,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.46"
+   ],
+   "languagePoint": "Reflexive nuances; ***elkaar***; ***zelf*** vs ***zelfs***",
+   "knm": "Maternity care at home; midwives (*verloskundige*); home births",
+   "cast": [
+    "Emre"
+   ]
+  },
+  {
+   "id": "2.48",
+   "title": "Ik kan morgen niet naar het consultatiebureau",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 10,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.47"
+   ],
+   "languagePoint": "Word order in the middle of the sentence: **time–manner–place (TeMPo)**, and where ***niet*** goes",
+   "knm": "The baby clinic (*consultatiebureau*); the national vaccination programme (free and voluntary); registering the birth at the gemeente ⚠︎",
+   "cast": [
+    "Emre"
+   ]
+  },
+  {
+   "id": "2.49",
+   "title": "Steeds meer diensten",
+   "kind": "lesson",
+   "part": 2,
+   "unit": 10,
+   "level": "B1",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.48"
+   ],
+   "languagePoint": "Comparison nuances: ***steeds* + comparative, *hoe … hoe*, *net zo … als***",
+   "knm": "Mental health care: huisarts → the practice mental-health nurse (*POH-GGZ*)",
+   "cast": [
+    "Sanne"
+   ]
+  },
+  {
+   "id": "2.50",
+   "title": "Beschuit met muisjes",
+   "kind": "ontknoping",
+   "part": 2,
+   "unit": 10,
+   "level": "B1",
+   "minutes": 12,
+   "skippable": false,
+   "requires": [
+    "2.49"
+   ],
+   "languagePoint": null,
+   "knm": "Child benefit (*kinderbijslag*, via the SVB); childcare allowance (*kinderopvangtoeslag*); birth leave for partners ⚠︎",
+   "cast": [
+    "Fatma",
+    "Ayşe (Fatma's moeder)",
+    "Marieke",
+    "Priya",
+    "Wim",
+    "Mevrouw Bakker",
+    "Joost",
+    "Lotte",
+    "Emre"
+   ]
+  },
+  {
+   "id": "2.51",
+   "title": "Examen B1: de avond voor het examen",
+   "kind": "exam",
+   "part": 2,
+   "unit": 10,
+   "level": "B1",
+   "minutes": 12,
+   "skippable": false,
+   "requires": [
+    "2.50"
+   ],
+   "languagePoint": null,
+   "knm": "KNM at full exam depth, sampled across several themes · the NT2 *Staatsexamen*'s own structure — Programma I (toward B1) and Programma II (toward B2), each with reading, listening, writing and speaking ⚠︎",
+   "cast": [
+    "Priya",
+    "Gemeenteambtenaar"
+   ]
+  },
+  {
+   "id": "3.1",
+   "title": "Ze moet het gedaan hebben",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 1,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "2.51"
+   ],
+   "languagePoint": "Modal verbs for likelihood, with the perfect: ***moeten / zullen (wel) / kunnen* + perfect** (\"must have / will have, probably / might have\") — building on *zal wel* (2.39)",
+   "knm": "Thousands of bikes are fished out of Amsterdam's canals every year; reporting vandalism",
+   "cast": [
+    "Emre",
+    "Joost",
+    "Sanne",
+    "Priya"
+   ]
+  },
+  {
+   "id": "3.2",
+   "title": "Als ik dat had geweten…",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 1,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.1"
+   ],
+   "languagePoint": "Unreal past conditionals: ***Als ik … had …, had ik … [participle]*** / ***… zou ik … hebben [participle]*** — a long-flagged construction, finally unlocked",
+   "knm": "You need a police report for insurance claims; who pays when a lease bike (*fiets van de zaak*) is damaged ⚠︎",
+   "cast": [
+    "Emre",
+    "Joost",
+    "Sanne",
+    "Priya"
+   ]
+  },
+  {
+   "id": "3.3",
+   "title": "Dat had nooit gedeeld mogen worden",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 1,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.2"
+   ],
+   "languagePoint": "Passive with modal verbs, as a verb cluster: ***moet worden opgelost; mocht niet bekeken worden; had niet bekeken mogen worden***",
+   "knm": "GDPR (AVG): who may view and share camera footage",
+   "cast": [
+    "Emre"
+   ]
+  },
+  {
+   "id": "3.4",
+   "title": "Ik wil je niet beschuldigen, maar…",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 1,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.3"
+   ],
+   "languagePoint": "Diplomatic language and hedging: ***het lijkt erop dat…, ik vraag me af of…, zou het kunnen dat…***; softening criticism",
+   "knm": "The confidential adviser (*vertrouwenspersoon*); mediation",
+   "cast": [
+    "Priya"
+   ]
+  },
+  {
+   "id": "3.5",
+   "title": "Het gesprek met HR",
+   "kind": "ontknoping",
+   "part": 3,
+   "unit": 1,
+   "level": "B1 → B2",
+   "minutes": 12,
+   "skippable": false,
+   "requires": [
+    "3.4"
+   ],
+   "languagePoint": null,
+   "knm": "Workplace conflict and harassment rules; police report vs internal procedure",
+   "cast": [
+    "Vertrouwenspersoon (Karin)",
+    "Lotte",
+    "Ingrid",
+    "Joost",
+    "Sanne",
+    "Emre"
+   ]
+  },
+  {
+   "id": "3.6",
+   "title": "Hoewel het veel geld is…",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 2,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.5"
+   ],
+   "languagePoint": "Concession and contrast: ***hoewel / ofschoon, ondanks (dat), desondanks, toch, echter, daarentegen, terwijl***",
+   "knm": "*Koop breekt geen huur*: a new owner takes over your lease",
+   "cast": [
+    "Sanne",
+    "Mevrouw Bakker"
+   ]
+  },
+  {
+   "id": "3.7",
+   "title": "Doordat de prijzen stijgen…",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 2,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.6"
+   ],
+   "languagePoint": "Cause and effect, in detail: ***doordat* vs *omdat***; ***door / dankzij / vanwege / wegens***; ***zodat* vs *opdat***; ***daardoor***",
+   "knm": "The housing shortage; buying vs renting; mortgages, NHG ⚠︎",
+   "cast": [
+    "Kees Visser"
+   ]
+  },
+  {
+   "id": "3.8",
+   "title": "Naar aanleiding van uw brief",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 2,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.7"
+   ],
+   "languagePoint": "Nominal, formal style: ***het indienen van, naar aanleiding van, in verband met, ten behoeve van***",
+   "knm": "Tenants' unions; Juridisch Loket; the 3-day cooling-off period when buying",
+   "cast": [
+    "Sanne"
+   ]
+  },
+  {
+   "id": "3.9",
+   "title": "Zowel jij als ik",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 2,
+   "level": "B1 → B2",
+   "minutes": 11,
+   "skippable": false,
+   "requires": [
+    "3.8"
+   ],
+   "languagePoint": "Correlatives: ***zowel … als, niet alleen … maar ook, noch … noch, enerzijds … anderzijds***",
+   "knm": "Waiting lists for social housing; lotteries; priority status (*urgentie*)",
+   "cast": [
+    "Sanne"
+   ]
+  },
+  {
+   "id": "3.10",
+   "title": "De nieuwe huisgenoot",
+   "kind": "ontknoping",
+   "part": 3,
+   "unit": 2,
+   "level": "B1 → B2",
+   "minutes": 12,
+   "skippable": false,
+   "requires": [
+    "3.9"
+   ],
+   "languagePoint": null,
+   "knm": "Rent law (*Wet betaalbare huur*) ⚠︎; tenants' rights when a building is sold",
+   "cast": [
+    "Sanne",
+    "Priya",
+    "Femke",
+    "Mevrouw Bakker"
+   ]
+  },
+  {
+   "id": "3.11",
+   "title": "Ik zit niet lekker in mijn vel",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 3,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.10"
+   ],
+   "languagePoint": "Emotional nuance and euphemism: ***overspannen, op zijn, het wordt me te veel, op je tandvlees lopen***",
+   "knm": "Burnout is common; start with the huisarts",
+   "cast": [
+    "Sanne"
+   ]
+  },
+  {
+   "id": "3.12",
+   "title": "De toenemende werkdruk",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 3,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.11"
+   ],
+   "languagePoint": "Participles used as adjectives (***de gestolen fiets, de toenemende druk***); the present participle as an adverb (***zuchtend, al lachend***)",
+   "knm": "Staff shortages in healthcare",
+   "cast": [
+    "Sanne",
+    "Femke"
+   ]
+  },
+  {
+   "id": "3.13",
+   "title": "Stel dat je stopt…",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 3,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.12"
+   ],
+   "languagePoint": "Hypothetical and conditional connectors: ***stel dat, gesteld dat, mits, tenzij* (review, 2.17), *indien, in geval van***",
+   "knm": "Retraining (*omscholing*); UWV",
+   "cast": [
+    "Sanne"
+   ]
+  },
+  {
+   "id": "3.14",
+   "title": "Nou ja, zo is het nou eenmaal",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 3,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.13"
+   ],
+   "languagePoint": "Advanced particles: ***nou*** (*nou ja / kom nou / nou en? / nou!*), ***toch maar, nou eenmaal, maar eens even***",
+   "knm": "Asking for help is normal",
+   "cast": [
+    "Joost"
+   ]
+  },
+  {
+   "id": "3.15",
+   "title": "De bedrijfsarts",
+   "kind": "ontknoping",
+   "part": 3,
+   "unit": 3,
+   "level": "B1 → B2",
+   "minutes": 12,
+   "skippable": false,
+   "requires": [
+    "3.14"
+   ],
+   "languagePoint": null,
+   "knm": "Sick-leave law (*Wet verbetering poortwachter*): at least 70% of salary for up to 2 years, the company doctor, return-to-work duties; WIA; the 113 crisis line",
+   "cast": [
+    "Sanne",
+    "Priya",
+    "Femke",
+    "Joost",
+    "Mevrouw Bakker"
+   ]
+  },
+  {
+   "id": "3.16",
+   "title": "Daar staat tegenover…",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 4,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.15"
+   ],
+   "languagePoint": "Building an argument: position, argument, counterargument, rebuttal, conclusion; ***weliswaar … maar, daar staat tegenover***",
+   "knm": "The nitrogen crisis; the Netherlands as the world's no. 2 agricultural exporter",
+   "cast": [
+    "Sietse Hoekstra",
+    "Femke",
+    "Priya"
+   ]
+  },
+  {
+   "id": "3.17",
+   "title": "Hij is ertegen dat…",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 4,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.16"
+   ],
+   "languagePoint": "***Er*, master class**: *er* + preposition + *dat / om te* (*Ik reken erop dat…; Ze heeft er geen zin in om…*); several *er*-functions in one sentence (*Er zijn er nog twee*)",
+   "knm": "The right to protest vs blocking roads",
+   "cast": [
+    "Ans Hoekstra",
+    "Sietse Hoekstra",
+    "Femke"
+   ]
+  },
+  {
+   "id": "3.18",
+   "title": "Het enige wat ik vraag",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 4,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.17"
+   ],
+   "languagePoint": "Relative *wat* vs *dat* (*alles wat, het enige wat, iets wat*); *wat* referring to a whole clause (*…, wat ik raar vind*)",
+   "knm": "Water boards (*waterschappen*, among the oldest democratic bodies); dykes; the Afsluitdijk; 26% of the country below sea level",
+   "cast": [
+    "Sietse Hoekstra",
+    "Femke",
+    "Daan",
+    "Ans Hoekstra",
+    "Priya"
+   ]
+  },
+  {
+   "id": "3.19",
+   "title": "Is ie d'r al?",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 4,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.18"
+   ],
+   "languagePoint": "Spoken vs standard Dutch: reduced forms (***'k, d'r, m'n, ie***); Frisian and regional accents; common \"errors\" (***hun hebben, groter als, me fiets***) as taaladvies explains them. **For recognising, not for using.**",
+   "knm": "Frisian is the second official language; regional identities; bonus: Flemish vs Dutch",
+   "cast": [
+    "Pake Hoekstra",
+    "Daan"
+   ]
+  },
+  {
+   "id": "3.20",
+   "title": "Het boerenprotest",
+   "kind": "ontknoping",
+   "part": 3,
+   "unit": 4,
+   "level": "B1 → B2",
+   "minutes": 13,
+   "skippable": false,
+   "requires": [
+    "3.19"
+   ],
+   "languagePoint": null,
+   "knm": "Groningen gas and the earthquakes; the polder model (a culture of compromise); provincial and water-board elections",
+   "cast": [
+    "Sietse Hoekstra",
+    "Femke",
+    "Daan",
+    "Priya",
+    "Ans Hoekstra"
+   ]
+  },
+  {
+   "id": "3.21",
+   "title": "Het aantal klachten is verdubbeld",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 5,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.20"
+   ],
+   "languagePoint": "Describing data and change: *stijgen / dalen / toenemen / afnemen* (*met / tot*), *verdubbelen*, *ruim de helft*, *bijna een derde*, *een op de vijf*, *procent*",
+   "knm": "Reporting nuisance (*overlast*) to the gemeente",
+   "cast": [
+    "Mevrouw Bakker",
+    "Wim",
+    "Femke"
+   ]
+  },
+  {
+   "id": "3.22",
+   "title": "Ik kan namelijk niet slapen",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 5,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.21"
+   ],
+   "languagePoint": "Reasoning and attitude adverbs: ***namelijk*** (never at the very start of the sentence!) · *immers, overigens, uiteraard, helaas*",
+   "knm": "The Omgevingswet (2024): permits and the local plan (*omgevingsplan*)",
+   "cast": [
+    "Femke",
+    "Wim",
+    "Mevrouw Bakker",
+    "Ingrid"
+   ]
+  },
+  {
+   "id": "3.23",
+   "title": "Hierbij maak ik bezwaar",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 5,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.22"
+   ],
+   "languagePoint": "The objection letter (*bezwaarschrift*): fixed phrases (*Hierbij maak ik bezwaar tegen…, Gelet op…, Ik verzoek u…, Mocht u vragen hebben…*) · *hier- / waar-* + preposition in formal writing (*hierbij, hiervan*; *…, waardoor* referring to a whole clause)",
+   "knm": "You can object (*bezwaar maken*) to a government decision within 6 weeks",
+   "cast": [
+    "Mevrouw Bakker",
+    "Wim"
+   ]
+  },
+  {
+   "id": "3.24",
+   "title": "Door bezwaar te maken…",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 5,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.23"
+   ],
+   "languagePoint": "Infinitive clauses: *door / zonder / in plaats van / na* … *te* + infinitive",
+   "knm": "The hearing (*hoorzitting*); after the objection comes an appeal (*beroep*) at the court; a complaint (*klacht*) about how you were treated is different, and can go to the Nationale Ombudsman",
+   "cast": [
+    "Joost"
+   ]
+  },
+  {
+   "id": "3.25",
+   "title": "De hoorzitting",
+   "kind": "ontknoping",
+   "part": 3,
+   "unit": 5,
+   "level": "B1 → B2",
+   "minutes": 13,
+   "skippable": false,
+   "requires": [
+    "3.24"
+   ],
+   "languagePoint": null,
+   "knm": "Good governance: the government has to follow its own rules (*beginselen van behoorlijk bestuur*)",
+   "cast": [
+    "Mevrouw Scholten",
+    "Dylan (Zoef)",
+    "Femke",
+    "Wim",
+    "Joost",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "3.26",
+   "title": "Wat betekent 'skeer'?",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 6,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.25"
+   ],
+   "languagePoint": "Understanding youth language and *straattaal* (*wollah, skeer, bro, osso, flexen, chillen*), with words from Sranantongo, Moroccan Arabic, Papiamentu and English. **For recognising, not for using** — none of these words ever appear in a correct answer.",
+   "knm": "Amsterdam's many languages, and the history behind *straattaal*",
+   "cast": [
+    "Emre",
+    "Femke"
+   ]
+  },
+  {
+   "id": "3.27",
+   "title": "Het is niet de bedoeling dat…",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 6,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.26"
+   ],
+   "languagePoint": "Softened rules and expectations: *het is de bedoeling dat, er wordt van je verwacht dat, je wordt geacht te, je hoort te*",
+   "knm": "Phones are banned in classrooms (since 2024) ⚠︎; the school guide (*schoolgids*) and the mentor",
+   "cast": [
+    "Emre",
+    "Elif",
+    "Fatma"
+   ]
+  },
+  {
+   "id": "3.28",
+   "title": "Wie het ook gedaan heeft…",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 6,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.27"
+   ],
+   "languagePoint": "Free relative clauses (*Wie dit leest…, Wat ik zag…*) and *wie / wat / waar … ook* (whoever, whatever, wherever)",
+   "knm": "Rules on suspension and expulsion ⚠︎; the school's complaints committee",
+   "cast": [
+    "Elif",
+    "Emre"
+   ]
+  },
+  {
+   "id": "3.29",
+   "title": "Hartstikke boos, uitermate teleurgesteld",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 6,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.28"
+   ],
+   "languagePoint": "Intensifiers and register: *hartstikke, keihard, mega, super-* (informal) vs *zeer, uitermate, bijzonder, buitengewoon* (formal)",
+   "knm": "Parents' rights and duties; the parents' council (MR); the school inspectorate (*onderwijsinspectie*)",
+   "cast": [
+    "Emre",
+    "Elif"
+   ]
+  },
+  {
+   "id": "3.30",
+   "title": "Het gesprek met de mentor",
+   "kind": "ontknoping",
+   "part": 3,
+   "unit": 6,
+   "level": "B1 → B2",
+   "minutes": 13,
+   "skippable": false,
+   "requires": [
+    "3.29"
+   ],
+   "languagePoint": null,
+   "knm": "Children under 16 need a parent's permission for an app to use their personal data (AVG); media literacy (*mediawijsheid*)",
+   "cast": [
+    "Mevrouw Jansen",
+    "Elif",
+    "Meneer De Wit",
+    "Emre"
+   ]
+  },
+  {
+   "id": "3.31",
+   "title": "Gecondoleerd",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 7,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.30"
+   ],
+   "languagePoint": "Condolences and euphemisms (*overlijden, heengaan, inslapen; Gecondoleerd, Veel sterkte*); fixed formulas and old subjunctive forms (*Hij ruste in vrede, Het ga je goed, Leve…*)",
+   "knm": "The euthanasia law (2002): strict care criteria, an independent second doctor, a review committee",
+   "cast": [
+    "Wim"
+   ]
+  },
+  {
+   "id": "3.32",
+   "title": "Ingevolge artikel 4…",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 7,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.31"
+   ],
+   "languagePoint": "Legal register → plain Dutch: reading and paraphrasing (*ingevolge, ten aanzien van, onverminderd*)",
+   "knm": "Advance directive (*wilsverklaring*), will, the notaris; the organ donor register (opt-out since 2020)",
+   "cast": [
+    "Mevrouw Bakker",
+    "Wim"
+   ]
+  },
+  {
+   "id": "3.33",
+   "title": "Wat ik niet snap, is…",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 7,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.32"
+   ],
+   "languagePoint": "Emphasis: fronting (*Dat geloof ik niet!*), cleft sentences (*Wat ik niet snap, is…; Het is Wim die…*), exclamations as subclauses (*Dat jij dat durft!*) — builds on the free relatives from 3.28",
+   "knm": "Inheritance law: children's legal share (*legitieme portie*)",
+   "cast": [
+    "Erik",
+    "Wim"
+   ]
+  },
+  {
+   "id": "3.34",
+   "title": "De appel valt niet ver van de boom",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 7,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.33"
+   ],
+   "languagePoint": "Idioms and proverbs about money and family (*op zwart zaad zitten, het onderste uit de kan willen, boontje komt om zijn loontje, de kogel is door de kerk*)",
+   "knm": "Dutch soberness about money (*doe maar gewoon*)",
+   "cast": [
+    "Mevrouw Bakker",
+    "Wim",
+    "Joost",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "3.35",
+   "title": "Bij de notaris",
+   "kind": "ontknoping",
+   "part": 3,
+   "unit": 7,
+   "level": "B1 → B2",
+   "minutes": 13,
+   "skippable": false,
+   "requires": [
+    "3.34"
+   ],
+   "languagePoint": null,
+   "knm": "Separation of church and state; freedom of religion; the \"completed life\" debate (*voltooid leven*)",
+   "cast": [
+    "Notaris Dekker",
+    "Mevrouw Bakker",
+    "Wim"
+   ]
+  },
+  {
+   "id": "3.36",
+   "title": "De wethouder zou…",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 8,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.35"
+   ],
+   "languagePoint": "News language: *zou* (\"allegedly\"), *naar verluidt, volgens ingewijden*; headline style (*Wethouder onder vuur na gelekte appjes*)",
+   "knm": "Press freedom; accountability in local government",
+   "cast": [
+    "Joost",
+    "Sanne",
+    "Priya"
+   ]
+  },
+  {
+   "id": "3.37",
+   "title": "Hij ontkende dat…",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 8,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.36"
+   ],
+   "languagePoint": "Reporting verbs: *beweren, ontkennen, toegeven, benadrukken, erkennen, suggereren*; reported questions and commands (*Hij vroeg haar om…*)",
+   "knm": "Freedom of expression (art. 7) vs discrimination and threats",
+   "cast": [
+    "Joost",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "3.38",
+   "title": "Goed bezig, Thomas",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 8,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.37"
+   ],
+   "languagePoint": "Irony, sarcasm and understatement (*Lekker dan. Nou, gezellig. Niet onaardig.*)",
+   "knm": "Dutch humour and understatement",
+   "cast": [
+    "Joost",
+    "Sanne"
+   ]
+  },
+  {
+   "id": "3.39",
+   "title": "Een motie van wantrouwen",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 8,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.38"
+   ],
+   "languagePoint": "Collocations: *een motie indienen, verantwoording afleggen, het vertrouwen opzeggen, ter discussie staan, rekening houden met*",
+   "knm": "The Netherlands Institute for Human Rights (*College voor de Rechten van de Mens*); the National Ombudsman; anonymous job applications",
+   "cast": [
+    "Joost",
+    "Sanne",
+    "Emre"
+   ]
+  },
+  {
+   "id": "3.40",
+   "title": "Het aftreden",
+   "kind": "ontknoping",
+   "part": 3,
+   "unit": 8,
+   "level": "B1 → B2",
+   "minutes": 13,
+   "skippable": false,
+   "requires": [
+    "3.39"
+   ],
+   "languagePoint": null,
+   "knm": "Ministerial responsibility; motions of no confidence; the Council of State (*Raad van State*); coalition politics",
+   "cast": [
+    "Joost",
+    "Sanne",
+    "Emre"
+   ]
+  },
+  {
+   "id": "3.41",
+   "title": "Onmisbaar en onbetaalbaar",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 9,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.40"
+   ],
+   "languagePoint": "Word formation: *on-, wan-, her-, -baar, -loos, -lijk, -heid, -ing, -schap*; compound nouns and their gender; female forms (*-e, -ster, -es*: *lerares, verpleegster*)",
+   "knm": "Primary vs secondary employment terms",
+   "cast": [
+    "Lieke (FietsFlow)",
+    "Priya"
+   ]
+  },
+  {
+   "id": "3.42",
+   "title": "U moet uw diploma overleggen",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 9,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.41"
+   ],
+   "languagePoint": "Separable vs inseparable verbs, where stress changes the meaning (*OVERleggen* vs *overLEGgen*, *VOORkomen* vs *voorKOMen* — review, 2.19, *ONDERgaan* vs *onderGAAN*)",
+   "knm": "Diploma evaluation (IDW: Nuffic / SBB)",
+   "cast": [
+    "Marloes (HR)",
+    "Priya"
+   ]
+  },
+  {
+   "id": "3.43",
+   "title": "Ik sta ervoor open, mits…",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 9,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.42"
+   ],
+   "languagePoint": "Negotiating: *Wat mij betreft…, Ik ben bereid om…, mits…, Zou u ervoor openstaan om…?*",
+   "knm": "Non-compete clauses (*concurrentiebeding*); pension (AOW + employer pension)",
+   "cast": [
+    "Lieke (FietsFlow)",
+    "Ingrid",
+    "Lotte"
+   ]
+  },
+  {
+   "id": "3.44",
+   "title": "…dat ik het eerder had moeten laten doen",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 9,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.43"
+   ],
+   "languagePoint": "Verb clusters with 3–4 verbs; the order of verbs in subclauses (*dat hij het had kunnen weten*; \"red\" vs \"green\" order)",
+   "knm": "Freelance (ZZP) vs employment; lifelong learning",
+   "cast": [
+    "Priya",
+    "Lotte"
+   ]
+  },
+  {
+   "id": "3.45",
+   "title": "Ja of nee?",
+   "kind": "ontknoping",
+   "part": 3,
+   "unit": 9,
+   "level": "B1 → B2",
+   "minutes": 13,
+   "skippable": false,
+   "requires": [
+    "3.44"
+   ],
+   "languagePoint": null,
+   "knm": "Gross/net, payroll tax, holiday pay; the expat 30% ruling ⚠︎",
+   "cast": [
+    "Ingrid",
+    "Lieke (FietsFlow)",
+    "Priya"
+   ]
+  },
+  {
+   "id": "3.46",
+   "title": "Lieve Ria, lieve Wim",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 10,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.45"
+   ],
+   "languagePoint": "Writing a speech: how to open, an anecdote, humour, a toast (*Proost op…, Lang leve het bruidspaar!*)",
+   "knm": "Civil marriage at the gemeente; a religious ceremony only after the civil one ⚠︎; 2–4 witnesses",
+   "cast": [
+    "Sanne",
+    "Femke"
+   ]
+  },
+  {
+   "id": "3.47",
+   "title": "Zeg maar, op zich, sowieso",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 10,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.46"
+   ],
+   "languagePoint": "Spoken discourse markers: *zeg maar, op zich, in principe, sowieso, hoe dan ook, dat gezegd hebbende, weet je wel*",
+   "knm": "Anyone can be a wedding official for a day (*BABS*)",
+   "cast": [
+    "Joost",
+    "Sanne",
+    "Femke"
+   ]
+  },
+  {
+   "id": "3.48",
+   "title": "Oude liefde roest niet",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 10,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.47"
+   ],
+   "languagePoint": "Idioms and proverbs about love and friendship (*in de wolken zijn, de knoop doorhakken, ja zeggen, voor de bijl gaan, door dik en dun, oude liefde roest niet*)",
+   "knm": "Prenuptial agreements; limited community of property (since 2018); using your partner's surname",
+   "cast": [
+    "Mevrouw Bakker",
+    "Wim"
+   ]
+  },
+  {
+   "id": "3.49",
+   "title": "Kortom: het komt erop neer dat…",
+   "kind": "lesson",
+   "part": 3,
+   "unit": 10,
+   "level": "B1 → B2",
+   "minutes": 10,
+   "skippable": false,
+   "requires": [
+    "3.48"
+   ],
+   "languagePoint": "Summarising and paraphrasing: *kortom, met andere woorden, het komt erop neer dat, samengevat*",
+   "knm": "(an exam skill)",
+   "cast": [
+    "Erik"
+   ]
+  },
+  {
+   "id": "3.50",
+   "title": "Ja, ik wil!",
+   "kind": "ontknoping",
+   "part": 3,
+   "unit": 10,
+   "level": "B1 → B2",
+   "minutes": 13,
+   "skippable": false,
+   "requires": [
+    "3.49"
+   ],
+   "languagePoint": null,
+   "knm": "The Kingdom of the Netherlands (4 countries); a recap of values",
+   "cast": [
+    "Thomas",
+    "Mevrouw Bakker",
+    "Wim",
+    "Joost",
+    "Lotte",
+    "Erik"
+   ]
+  },
+  {
+   "id": "3.51",
+   "title": "Examen B2: nu is Priya de coach",
+   "kind": "exam",
+   "part": 3,
+   "unit": 10,
+   "level": "B2",
+   "minutes": 13,
+   "skippable": false,
+   "requires": [
+    "3.50"
+   ],
+   "languagePoint": null,
+   "knm": "The Staatsexamen NT2's Programma II (B2) structure: reading, listening, writing and speaking, at a more academic register than Programma I ⚠︎",
+   "cast": [
+    "Priya",
+    "Radionieuwslezer"
+   ]
+  }
+ ]
+}

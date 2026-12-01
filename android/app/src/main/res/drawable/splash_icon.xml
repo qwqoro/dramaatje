@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The launch screen's white chat bubble (same shape as the "chat" icon in app/icons.js). Android 12+ draws a splash
+     icon on a 288 dp square and shows only the middle 192 dp circle, so the bubble sits in the centre with room around
+     it: about 87 dp across, the size of the bubble on the web splash that takes over from this. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="66"
+    android:viewportHeight="66">
+    <group android:translateX="21" android:translateY="21">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M7.9,20A9,9 0,1 0,4 16.1L2,22Z" />
+    </group>
+</vector>

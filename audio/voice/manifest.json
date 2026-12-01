@@ -1,0 +1,774 @@
+{
+ "0.1": {
+  "M02": {
+   "files": {
+    "default": {
+     "file": "audio/voice/0.1/M02.webm",
+     "duration": 16.42
+    }
+   }
+  },
+  "M01": {
+   "files": {
+    "default": {
+     "file": "audio/voice/0.1/M01.webm",
+     "duration": 15.53
+    }
+   }
+  },
+  "M03": {
+   "files": {
+    "default": {
+     "file": "audio/voice/0.1/M03.webm",
+     "duration": 14.89
+    }
+   }
+  },
+  "M04": {
+   "files": {
+    "default": {
+     "file": "audio/voice/0.1/M04.webm",
+     "duration": 10.33
+    }
+   }
+  },
+  "M05": {
+   "files": {
+    "default": {
+     "file": "audio/voice/0.1/M05.webm",
+     "duration": 10.97
+    }
+   }
+  },
+  "M06": {
+   "files": {
+    "default": {
+     "file": "audio/voice/0.1/M06.webm",
+     "duration": 9.07
+    }
+   }
+  }
+ },
+ "1.2": {
+  "M01": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.2/M01.webm",
+     "duration": 10.19
+    }
+   }
+  },
+  "M14": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.2/M14.webm",
+     "duration": 9.99
+    }
+   }
+  },
+  "M22": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.2/M22.webm",
+     "duration": 9.36
+    }
+   }
+  }
+ },
+ "1.3": {
+  "M12": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.3/M12.webm",
+     "duration": 15.51
+    }
+   }
+  },
+  "M07": {
+   "files": {
+    "hij": {
+     "file": "audio/voice/1.3/M07.hij.webm",
+     "duration": 19.75
+    },
+    "zij": {
+     "file": "audio/voice/1.3/M07.zij.webm",
+     "duration": 21.14
+    }
+   }
+  }
+ },
+ "1.5": {
+  "M06": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.5/M06.webm",
+     "duration": 12.88
+    }
+   }
+  },
+  "M15": {
+   "files": {
+    "hij": {
+     "file": "audio/voice/1.5/M15.hij.webm",
+     "duration": 12.16
+    },
+    "zij": {
+     "file": "audio/voice/1.5/M15.zij.webm",
+     "duration": 12.34
+    }
+   }
+  },
+  "M22": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.5/M22.webm",
+     "duration": 13.93
+    }
+   }
+  },
+  "M27": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.5/M27.webm",
+     "duration": 10.09
+    }
+   }
+  }
+ },
+ "1.7": {
+  "M02": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.7/M02.webm",
+     "duration": 3.71
+    }
+   }
+  },
+  "M01": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.7/M01.webm",
+     "duration": 3.35
+    }
+   }
+  },
+  "M06": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.7/M06.webm",
+     "duration": 6.31
+    }
+   }
+  }
+ },
+ "1.51": {
+  "M07": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.51/M07.webm",
+     "duration": 11.26
+    }
+   }
+  }
+ },
+ "3.19": {
+  "M04": {
+   "files": {
+    "default": {
+     "file": "audio/voice/3.19/M04.webm",
+     "duration": 5.24
+    }
+   }
+  },
+  "M01": {
+   "files": {
+    "default": {
+     "file": "audio/voice/3.19/M01.webm",
+     "duration": 5.72
+    }
+   }
+  },
+  "M02": {
+   "files": {
+    "default": {
+     "file": "audio/voice/3.19/M02.webm",
+     "duration": 3.6
+    }
+   }
+  },
+  "M03": {
+   "files": {
+    "default": {
+     "file": "audio/voice/3.19/M03.webm",
+     "duration": 5.32
+    }
+   }
+  },
+  "M05": {
+   "files": {
+    "default": {
+     "file": "audio/voice/3.19/M05.webm",
+     "duration": 4.78
+    }
+   }
+  },
+  "M06": {
+   "files": {
+    "default": {
+     "file": "audio/voice/3.19/M06.webm",
+     "duration": 4.99
+    }
+   }
+  }
+ },
+ "1.16": {
+  "M05": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.16/M05.webm",
+     "duration": 9.94
+    }
+   }
+  }
+ },
+ "0.2": {
+  "M01": {
+   "files": {
+    "default": {
+     "file": "audio/voice/0.2/M01.webm",
+     "duration": 13.72
+    }
+   }
+  },
+  "M02": {
+   "files": {
+    "default": {
+     "file": "audio/voice/0.2/M02.webm",
+     "duration": 13.93
+    }
+   }
+  },
+  "M03": {
+   "files": {
+    "default": {
+     "file": "audio/voice/0.2/M03.webm",
+     "duration": 17.34
+    }
+   }
+  },
+  "M04": {
+   "files": {
+    "default": {
+     "file": "audio/voice/0.2/M04.webm",
+     "duration": 16.35
+    }
+   }
+  },
+  "M05": {
+   "files": {
+    "default": {
+     "file": "audio/voice/0.2/M05.webm",
+     "duration": 15.09
+    }
+   }
+  },
+  "M06": {
+   "files": {
+    "default": {
+     "file": "audio/voice/0.2/M06.webm",
+     "duration": 17.97
+    }
+   }
+  }
+ },
+ "0.3": {
+  "M01": {
+   "files": {
+    "default": {
+     "file": "audio/voice/0.3/M01.webm",
+     "duration": 10.74
+    }
+   }
+  }
+ },
+ "0.4": {
+  "M01": {
+   "files": {
+    "default": {
+     "file": "audio/voice/0.4/M01.webm",
+     "duration": 12.99
+    }
+   }
+  },
+  "M02": {
+   "files": {
+    "default": {
+     "file": "audio/voice/0.4/M02.webm",
+     "duration": 13.32
+    }
+   }
+  },
+  "M03": {
+   "files": {
+    "default": {
+     "file": "audio/voice/0.4/M03.webm",
+     "duration": 12.14
+    }
+   }
+  },
+  "M04": {
+   "files": {
+    "default": {
+     "file": "audio/voice/0.4/M04.webm",
+     "duration": 14.36
+    }
+   }
+  },
+  "M05": {
+   "files": {
+    "default": {
+     "file": "audio/voice/0.4/M05.webm",
+     "duration": 13.96
+    }
+   }
+  },
+  "M06": {
+   "files": {
+    "default": {
+     "file": "audio/voice/0.4/M06.webm",
+     "duration": 13.45
+    }
+   }
+  }
+ },
+ "1.1": {
+  "M02": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.1/M02.webm",
+     "duration": 9.82
+    }
+   }
+  },
+  "M08": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.1/M08.webm",
+     "duration": 4.6
+    }
+   }
+  },
+  "M22": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.1/M22.webm",
+     "duration": 6.05
+    }
+   }
+  }
+ },
+ "1.4": {
+  "M10": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.4/M10.webm",
+     "duration": 15.68
+    }
+   }
+  },
+  "M19": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.4/M19.webm",
+     "duration": 15.66
+    }
+   }
+  }
+ },
+ "1.6": {
+  "M01": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.6/M01.webm",
+     "duration": 7.52
+    }
+   }
+  },
+  "M17": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.6/M17.webm",
+     "duration": 5.87
+    }
+   }
+  }
+ },
+ "1.8": {
+  "M13": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.8/M13.webm",
+     "duration": 3.65
+    }
+   }
+  },
+  "M22": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.8/M22.webm",
+     "duration": 6.72
+    }
+   }
+  }
+ },
+ "1.9": {
+  "M14": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.9/M14.webm",
+     "duration": 5.99
+    }
+   }
+  }
+ },
+ "1.10": {
+  "M14": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.10/M14.webm",
+     "duration": 12.48
+    }
+   }
+  }
+ },
+ "1.11": {
+  "M02": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.11/M02.webm",
+     "duration": 9.34
+    }
+   }
+  },
+  "M12": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.11/M12.webm",
+     "duration": 7.48
+    }
+   }
+  }
+ },
+ "1.12": {
+  "M11": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.12/M11.webm",
+     "duration": 8.33
+    }
+   }
+  }
+ },
+ "1.14": {
+  "M11": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.14/M11.webm",
+     "duration": 10.9
+    }
+   }
+  }
+ },
+ "1.15": {
+  "M12": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.15/M12.webm",
+     "duration": 5.91
+    }
+   }
+  }
+ },
+ "1.19": {
+  "M05": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.19/M05.webm",
+     "duration": 15.15
+    }
+   }
+  }
+ },
+ "1.27": {
+  "M04": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.27/M04.webm",
+     "duration": 11.79
+    }
+   }
+  }
+ },
+ "1.30": {
+  "M08": {
+   "files": {
+    "default": {
+     "file": "audio/voice/1.30/M08.webm",
+     "duration": 7.7
+    }
+   }
+  }
+ },
+ "2.26": {
+  "M01": {
+   "files": {
+    "default": {
+     "file": "audio/voice/2.26/M01.webm",
+     "duration": 12.9
+    }
+   }
+  },
+  "M02": {
+   "files": {
+    "default": {
+     "file": "audio/voice/2.26/M02.webm",
+     "duration": 10.0
+    }
+   }
+  },
+  "M03": {
+   "files": {
+    "default": {
+     "file": "audio/voice/2.26/M03.webm",
+     "duration": 6.87
+    }
+   }
+  },
+  "M04": {
+   "files": {
+    "default": {
+     "file": "audio/voice/2.26/M04.webm",
+     "duration": 8.55
+    }
+   }
+  },
+  "M05": {
+   "files": {
+    "default": {
+     "file": "audio/voice/2.26/M05.webm",
+     "duration": 9.0
+    }
+   }
+  },
+  "M06": {
+   "files": {
+    "default": {
+     "file": "audio/voice/2.26/M06.webm",
+     "duration": 7.5
+    }
+   }
+  },
+  "M07": {
+   "files": {
+    "default": {
+     "file": "audio/voice/2.26/M07.webm",
+     "duration": 7.48
+    }
+   }
+  }
+ },
+ "2.29": {
+  "M01": {
+   "files": {
+    "default": {
+     "file": "audio/voice/2.29/M01.webm",
+     "duration": 8.67
+    }
+   }
+  },
+  "M02": {
+   "files": {
+    "default": {
+     "file": "audio/voice/2.29/M02.webm",
+     "duration": 8.93
+    }
+   }
+  },
+  "M03": {
+   "files": {
+    "default": {
+     "file": "audio/voice/2.29/M03.webm",
+     "duration": 7.46
+    }
+   }
+  },
+  "M04": {
+   "files": {
+    "default": {
+     "file": "audio/voice/2.29/M04.webm",
+     "duration": 11.34
+    }
+   }
+  },
+  "M05": {
+   "files": {
+    "default": {
+     "file": "audio/voice/2.29/M05.webm",
+     "duration": 8.12
+    }
+   }
+  },
+  "M06": {
+   "files": {
+    "default": {
+     "file": "audio/voice/2.29/M06.webm",
+     "duration": 12.08
+    }
+   }
+  },
+  "M07": {
+   "files": {
+    "default": {
+     "file": "audio/voice/2.29/M07.webm",
+     "duration": 7.3
+    }
+   }
+  }
+ },
+ "2.51": {
+  "M07": {
+   "files": {
+    "default": {
+     "file": "audio/voice/2.51/M07.webm",
+     "duration": 9.41
+    }
+   }
+  }
+ },
+ "3.11": {
+  "M01": {
+   "files": {
+    "default": {
+     "file": "audio/voice/3.11/M01.webm",
+     "duration": 15.51
+    }
+   }
+  },
+  "M02": {
+   "files": {
+    "default": {
+     "file": "audio/voice/3.11/M02.webm",
+     "duration": 9.35
+    }
+   }
+  },
+  "M03": {
+   "files": {
+    "default": {
+     "file": "audio/voice/3.11/M03.webm",
+     "duration": 5.14
+    }
+   }
+  },
+  "M04": {
+   "files": {
+    "default": {
+     "file": "audio/voice/3.11/M04.webm",
+     "duration": 10.77
+    }
+   }
+  },
+  "M05": {
+   "files": {
+    "default": {
+     "file": "audio/voice/3.11/M05.webm",
+     "duration": 4.68
+    }
+   }
+  },
+  "M06": {
+   "files": {
+    "default": {
+     "file": "audio/voice/3.11/M06.webm",
+     "duration": 3.27
+    }
+   }
+  }
+ },
+ "3.47": {
+  "M01": {
+   "files": {
+    "default": {
+     "file": "audio/voice/3.47/M01.webm",
+     "duration": 5.56
+    }
+   }
+  },
+  "M02": {
+   "files": {
+    "default": {
+     "file": "audio/voice/3.47/M02.webm",
+     "duration": 5.13
+    }
+   }
+  },
+  "M03": {
+   "files": {
+    "default": {
+     "file": "audio/voice/3.47/M03.webm",
+     "duration": 4.56
+    }
+   }
+  },
+  "M04": {
+   "files": {
+    "default": {
+     "file": "audio/voice/3.47/M04.webm",
+     "duration": 5.94
+    }
+   }
+  },
+  "M05": {
+   "files": {
+    "default": {
+     "file": "audio/voice/3.47/M05.webm",
+     "duration": 4.09
+    }
+   }
+  },
+  "M06": {
+   "files": {
+    "default": {
+     "file": "audio/voice/3.47/M06.webm",
+     "duration": 5.3
+    }
+   }
+  },
+  "M07": {
+   "files": {
+    "default": {
+     "file": "audio/voice/3.47/M07.webm",
+     "duration": 3.48
+    }
+   }
+  },
+  "M08": {
+   "files": {
+    "default": {
+     "file": "audio/voice/3.47/M08.webm",
+     "duration": 4.26
+    }
+   }
+  }
+ },
+ "3.51": {
+  "M05": {
+   "files": {
+    "default": {
+     "file": "audio/voice/3.51/M05.webm",
+     "duration": 11.32
+    }
+   }
+  }
+ }
+}

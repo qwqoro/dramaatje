@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The launch screen's orange: the same as the web splash (#splash in app/style.css) and the app's accent. -->
+<resources>
+    <color name="splash_background">#E8590C</color>
+</resources>
